@@ -14,7 +14,49 @@ _Please note that each lab participant will have a unique USERNUMBER, which you 
 
 * Step 2: Login to Adobe Target using the following credentials
 
-User Name: Labuser<USERNUMBER>@adobetest.com
+User Name: labuser@adobetest.com
 Password: TargetRocks123
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img1.jpg)
+
+* Step 3: Click on the “Target” link on left pane, and launch the Target card to see the activities list
+
+##Exercise 2: Your Travel Site - first look.
+
+* Step 1: Browse to the following url:
+
+http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img2.jpg)
+
+* Step 2: Navigate to the bottom of page and fill form to sign up
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img3.jpg)
+
+* Step 3: Note the Id that is returned, this will be used in later portions of this session:
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img4.jpg)
+
+##Exercise 3: Chrome Browser Tools : Using PostMan plugin to see APIs in action
+
+* Step 1: Click on the PostMan Icon on the Chrome browser toolbar, or access from Plugins
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img5.jpg)
+
+* Step 2: View the collections
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img6.jpg)
+
+* Step 3: Import the collection for the lab using the url ""
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img7.jpg)
+
+* Step 4: Run the API “Get mbox settings”
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img8.jpg)
+
+
+
+
+
+
