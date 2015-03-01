@@ -13,7 +13,7 @@ _Adobe Target does not allow setting a custom function to pass parameters to mbo
 
 * Step 2: Update mbox.js to invoke this function to pass into mbox call, using PostMan to invoke the api “02. Update mbox settings”
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson2_img1.jpg)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson2_img1.png)
 
 ## Exercise 2: Setup your “Travelsite” to generate unique client id
 
@@ -21,7 +21,7 @@ _Adobe Target does not allow setting a custom function to pass parameters to mbo
 
 https://adobesummit2015.marketing.adobe.com/content/mac/adobesummit2015/target/setup.html#mboxDownload 
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson2_img2.jpg)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson2_img2.png)
 
 You may also use the API below to download the same:
 `Mbox.js download api`
