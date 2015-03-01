@@ -29,7 +29,7 @@ _Create the MOST SPECIFIC audience first in the Experience Targeting activity. T
 
 * Step 4: Click add experience and enter the URL to your travel website in the activity URL
 
-http://scoroi.github.io/adobesummit2015/labuser<USERNUMBER>.html
+http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img4.png)
 
