@@ -1,0 +1,42 @@
+## Objective
+
+In this lesson you will learn about Experience Targeted Activity. Our goal is to target the same visitor across multiple devices. The visitor in our example is identified by a unique client id, also known as a “third party id”. We will lay the groundwork to pass this unique third party id to Adobe Target using a special function within mbox.js.
+
+
+***
+_Adobe Target does not allow setting a custom function to pass parameters to mbox.js. Use the mboxsettings apis to these type of advanced changes to mbox.js_
+***
+
+## Exercise 1: Passing Third party Id to Adobe Target from Travel site
+
+* Step 1: View source of the Travel site, using the Chrome Browser and locate the method getMbox3rdPartyIdParameter()
+
+* Step 2: Update mbox.js to invoke this function to pass into mbox call, using PostMan to invoke the api “02. Update mbox settings”
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson2_img1.jpg)
+
+## Exercise 2: Setup your “Travelsite” to generate unique client id
+
+* Step 1: Download and update the mbox.js using Target standard:
+
+https://adobesummit2015.marketing.adobe.com/content/mac/adobesummit2015/target/setup.html#mboxDownload 
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson2_img2.jpg)
+
+You may also use the API below to download the same:
+`Mbox.js download api`
+
+`GET http://admin10.testandtarget.omniture.com/admin/rest/v1/mboxjs/download?email=labuser@adobesummit2015.com&password=XX&client=adobesummit2015`
+
+* Step 2: Update the mbox.js file in your workspace with the file downloaded above. 
+
+* Step 3: Reload the page in the Chrome browser and inspect the mbox call, you should see the client id being passed to Adobe Target
+
+## Conclusion
+
+In this lesson you learnt how Target manages Visitor Profiles and sessions. We learnt how to look up the visitor profile using the Profile APIs. We also learnt the concept of a third party id, and how we can pass in this id from your site using mbox.js. 
+
+Next you will be learning how to actually use Adobe Target to deliver content to this website using the client id and other parameters 
+
+
+
