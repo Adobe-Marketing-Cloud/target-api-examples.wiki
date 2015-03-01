@@ -22,7 +22,7 @@ http://scoroi.github.io/adobesummit2015/labuser<USERNUMBER>.html.
 
 * Step 6: Verify that you are seeing the Mobile Web Experience.
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img1.jpg)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img1.png)
 
 ##Exercise 2: Understand mobile app targeting
 
@@ -45,15 +45,15 @@ _NOTE: This particular call has been made via curl because Chrome browser add-on
 
 `var mboxCurrent=mboxFactories.get('default').get('premiumReleaseLeft',-1);mboxCurrent.setEventTime('include.start');document.write('<div style="visibility: hidden; display: none" id="mboxImported-default-premiumReleaseLeft">');document.write('<div id=\"mboxClick-premiumReleaseLeft\" onclick=\"mboxFactories.get(\'default\').getSignaler().signal(\'click\', \'premiumReleaseLeft-clicked\', \'mboxTarget=4362.1541\')\">');document.write('<!-- Offer Id: 8064  --><!-- \n\t\t\t\t\t\t\t    \t{\n\t\t\t\t\t\t\t    \t\t\"imageUrl\": \"images\/cancun.jpg\",\n\t\t\t\t\t\t\t\t\t\t\"offerName\": \"Cancun like never before (Purchase on mobile)\",\n\t\t\t\t\t\t\t\t\t\t\"offerContent\": \"We travel not to escape life, but for life not to escape us. This release is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\"\n\t\t\t\t\t\t\t    \t}\n\t\t\t\t\t\t\t     -->\n<section>\n\t\t\t\t\t\t\t\t\t<a href=\"#\" class=\"image featured\"><img src=\"images\/cancun.jpg\" alt=\"\" \/><\/a>\n\t\t\t\t\t\t\t\t\t<header>\n\t\t\t\t\t\t\t\t\t\t<h3>Cancun like never before (Purchase on mobile)<\/h3>\n\t\t\t\t\t\t\t\t\t<\/header>\n\t\t\t\t\t\t\t\t\t<p>We travel not to escape life, but for life not to escape us. This <a href=\"https:\/\/www.adobe.com\/solutions\/testing-targeting.html#\">release<\/a> is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<\/section>');document.write('<\/div>');document.write('</div>');mboxCurrent.setEventTime('include.end');mboxFactories.get('default').get('premiumReleaseLeft',-1).loaded();mboxFactories.get('default').getPCId().forceId("1214325.21_19");`
 
-++ Conclusion
+##Conclusion
 
 In this exercise you verified that the mobile native app targeting works by issing a command to the edge server simulating an actual native mobile app
 
-++ Exercise 3: Build native mobile app experience in Android studio
+##Exercise 3: Build native mobile app experience in Android studio
 
 Now lets create that native mobile app experience
 
-+ Step 1: Inspect the Native mobile app offer
+* Step 1: Inspect the Native mobile app offer
 
 In Target Standard, click on “Content” menu – and search for “Native mobile application” offer
 
