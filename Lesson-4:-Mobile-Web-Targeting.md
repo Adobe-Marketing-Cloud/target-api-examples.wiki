@@ -87,35 +87,7 @@ Contents of Native mobile app offer
 
 * Step 3: Edit the fetchAndSetExperience method to look like this
 
-`private void fetchAndSetExperience(Properties appProperties,`
-                                   `Map<String, Object> additionalParameters) {`
-    `Target.clearCookies();`
-    `final String url = appProperties.getProperty("url");`
-    `String mbox = appProperties.getProperty("mbox");`
-    `String nativeAppMboxParameter = appProperties.getProperty("nativeAppMboxParameter");`
-    `Map<String, Object> parameters = new HashMap<>();`
-    `parameters.put(nativeAppMboxParameter, "true");`
-    `parameters.put("mbox3rdPartyId", getMbox3rdPartyId());`
-    `for (Map.Entry<String, Object> parameterEntry : additionalParameters.entrySet()) {`
-        `parameters.put(parameterEntry.getKey(), parameterEntry.getValue());`
-    `}`
-    `TargetLocationRequest locationRequest = Target.createRequest(mbox, url, parameters);`
-    `final TargetExperience targetExperience = this;`
-    `Target.loadRequest(locationRequest, new Target.TargetCallback<String>() {`
-        `@Override`
-        `public void call(final String content) {`
-            `targetExperience.runOnUiThread(new Runnable() {`
-                `@Override`
-                `public void run() {`
-                    `MobilePayload mobilePayload = getMobilePayload(content);`
-                    `new DownloadImageTask(experienceImage).execute(url + mobilePayload.getImageUrl());`
-                    `offerName.setText(mobilePayload.getOfferName());`
-                    `offerContent.setText(mobilePayload.getOfferContent());`
-                `}`
-            `});`
-        `}`
-    `});`
-`}`
+https://gist.github.com/nipunnair/a162c88e3142936c7861
 
 * Step 4: Start the Android Studio and open the AdobeSummit project
 
