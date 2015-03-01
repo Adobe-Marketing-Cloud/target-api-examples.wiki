@@ -27,33 +27,33 @@ Password: TargetRocks123
 
 http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img2.jpg)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img2.png)
 
 * Step 2: Navigate to the bottom of page and fill form to sign up
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img3.jpg)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img3.png)
 
 * Step 3: Note the Id that is returned, this will be used in later portions of this session:
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img4.jpg)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img4.png)
 
 ##Exercise 3: Chrome Browser Tools : Using PostMan plugin to see APIs in action
 
 * Step 1: Click on the PostMan Icon on the Chrome browser toolbar, or access from Plugins
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img5.jpg)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img5.png)
 
 * Step 2: View the collections
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img6.jpg)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img6.png)
 
 * Step 3: Import the collection for the lab using the url ""
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img7.jpg)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img7.png)
 
 * Step 4: Run the API “Get mbox settings”
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img8.jpg)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img8.png)
 
 
 
