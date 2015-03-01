@@ -2,7 +2,7 @@
 
 This lesson will get you familiar with the tools that will be used during the session. You will do some basic operations with each tool to make sure that the rest of the lessons can be completed without issues.
 
-_Alert: Ask for your USER NUMBER !_
+**_Alert: Ask for your USER NUMBER !_**
 
 _Please note that each lab participant will have a unique USERNUMBER, which you will use to substitute in the rest of this session!_
 ***
