@@ -6,15 +6,17 @@ In this lesson you will create a simple mobile web application that will show ex
 Set up mobile app code project in the Android Studio using the Adobe mobile sdk:
 (https://github.com/Adobe-Marketing-Cloud/mobile-services/tree/master/sdks/Android/AdobeMobileLibrary)
 
-* Step 1: Open up Terminal
+* Step 1: Open Android Studio, and open the android project located in the folder:
+<HOME>/target-api-examples/android-sdk
 
-* Step 2: Browser to ~/.
+* Step 2: Update the app.properties in the <PROJECT>/app/assets folder to use your lab user name. This will be passed as a parameter to the mbox calls.
 
-* Step 3: Clone the Adobe Summit project
+`mbox=premiumReleaseLeft`
+`url=http://scoroi.github.io/adobesummit2015/`
+`nativeAppMboxParameter=nativeMobileApp`
+`nativeAppMboxParameterValue=labuser<USERNUMBER>`
+`purchaseProfileParameter=profile.purchaseOnMobile`
 
-git clone https://github.com/scoroi/adobesummit2015.git
-
-* Step 4: Open Android Studio, and import the project from the local folder retrieved from github
 
 * Step 5: Start the Browser Simulator and browse to your website:
 
