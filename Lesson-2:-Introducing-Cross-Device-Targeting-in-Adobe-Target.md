@@ -9,13 +9,17 @@ _Adobe Target does not allow setting a custom function to pass parameters to mbo
 
 ## Exercise 1: Passing Third party Id to Adobe Target from Travel site
 
-* Step 1: View source of the Travel site, using the Chrome Browser and locate the method getMbox3rdPartyIdParameter()
+* Step 1: In Chrome browser, browser to the javascript source 
+http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/js/site.js
 
-* Step 2: Update mbox.js to invoke this function to pass into mbox call, using PostMan to invoke the api “02. Update mbox settings”
+* Step 2: Note how the method getMbox3rdPartyIdParameter() generates a returns a third party id. This value needs to be passed in the mbox call to Target.
+
+* Step 3: Update mbox.js to invoke this function to pass into mbox call. We will use PostMan to do this.
+Open up postman and Invoke the api “02. Update mbox settings”
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson2_img1.png)
 
-## Exercise 2: Setup your “Travelsite” to generate unique client id
+## Exercise 2: Setup the Travel site to generate unique client id
 
 * Step 1: Download and update the mbox.js using Target standard:
 
@@ -26,7 +30,7 @@ https://adobesummit2015.marketing.adobe.com/content/mac/adobesummit2015/target/s
 You may also use the API below to download the same:
 `Mbox.js download api`
 
-`GET http://admin10.testandtarget.omniture.com/admin/rest/v1/mboxjs/download?email=labuser@adobesummit2015.com&password=XX&client=adobesummit2015`
+`GET http://admin10.testandtarget.omniture.com/admin/rest/v1/mboxjs/download?email=labusersummit@gmail.com&password=TargetRocks123&client=adobesummit2015`
 
 * Step 2: Update the mbox.js file in your workspace with the file downloaded above. 
 
