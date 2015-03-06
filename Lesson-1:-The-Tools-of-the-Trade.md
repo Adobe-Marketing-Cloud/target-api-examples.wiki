@@ -31,7 +31,12 @@ http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<U
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img2.png)
 
-* Step 2: Navigate to the bottom of page and fill form to sign up
+* Step 2: Navigate to the bottom of page and fill form to sign up, use the following user name and password:
+
+User Name: labuser<USERNUMBER>@adobesummit.com
+Password: pass
+
+** The password is not validated **
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img3.png)
 
