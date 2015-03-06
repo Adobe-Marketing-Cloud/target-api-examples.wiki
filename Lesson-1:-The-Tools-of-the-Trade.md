@@ -47,7 +47,7 @@ http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<U
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img6.png)
 
-* Step 3: Import the collection for the lab using the url ""
+* Step 3: Import the collection for the lab using the url "https://www.getpostman.com/collections/028867f78beb78f19c25"
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img7.png)
 
