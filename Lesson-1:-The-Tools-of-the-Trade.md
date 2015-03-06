@@ -14,7 +14,9 @@ _Please note that each lab participant will have a unique USERNUMBER, which you 
 
 * Step 2: Login to Adobe Target using the following credentials
 
-User Name: labuser@adobetest.com
+https://adobesummit2015.marketing.adobe.com/
+
+User Name: labusersummit@gmail.com
 Password: TargetRocks123
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img1.jpg)
