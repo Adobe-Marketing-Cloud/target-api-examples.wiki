@@ -6,7 +6,7 @@ Our goal is to setup an activity which will be used across several devices. To d
 
 We will using 2 pre defined audiences in target standard and set up experiences to deliver specific to these.
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img0.png)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img0.jpg)
 
 ##Exercise 1: 
 
