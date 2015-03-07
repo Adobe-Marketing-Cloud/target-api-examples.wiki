@@ -25,7 +25,7 @@ for example : Adobe Summit Lab 2015 – User71
 
 * Step 4: In this step, we will be adding all the audiences to be used in our activity.
 
-_Create the MOST SPECIFIC audience first in the Experience Targeting activity. This is how the server will evaluates the audiences_
+_Create the MOST SPECIFIC audience first in the Experience Targeting activity. The reason for this is because the Visitor will be evaluated in serial order of the experiences. So if the visitor qualifies for the first experience, then the next one will not be evaluated._
 
 * Step 4a: Click "Add Audiences" button, and Choose most specific audience - Audience "A: Users that purchased on mobile". 
 
