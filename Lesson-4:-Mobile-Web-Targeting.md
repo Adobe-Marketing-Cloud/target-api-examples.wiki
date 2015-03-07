@@ -115,17 +115,13 @@ Contents of Native mobile app offer
             });
         }
     });
-}```
+}`
 
-* Step 4: Start the Android Studio and open the AdobeSummit project
+* Step 4: Now hit the Green Play button to compile and run the emulator
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img4.png)
 
 * Step 5: In Android simulator login via mobile app (Android Summit) in order to receive your mbox3rdPartyId and then receive mobile app targeted experience on next screen
-
-_Hint: In order to easily complete text input via command line into simulator use adb binary from Android Sdk platform tools: _
-
-`_adb shell input text 'labuser17@adobesummit.com'_`
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img5.png)
 
