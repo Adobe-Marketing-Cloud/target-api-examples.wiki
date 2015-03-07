@@ -4,7 +4,7 @@ In this lesson, you will be setting up an experience targeted activity in Adobe 
 
 Our goal is to setup an activity which will be used across several devices. To do this we will use pre defined audience definitions targeting specific devices and create experiences for them
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img0.jpg)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img0.png)
 
 ##Exercise 1: 
 
@@ -68,13 +68,15 @@ Experience A will look like this
 
 * Step 9: By similar steps add All Visitors as the audience D which has the default experience. The end activity diagram result should look the following way:
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img11.png)
-
-* Step 10: Add Conversion to Metrics as a click from any display mbox
-
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img12.png)
 
+* Step 10: Add Conversion to Metrics as a click from any display mbox.
+
 * Step 11: Save and close the activity without any changes to Settings tab. After that activate the activity.
+
+Your activity will now contain the experiences as shown here
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img12.png)
 
 * Step 12: Fire up the browser and go to your travel website. You should see the experience D corresponding to the “All Visitors” audience.
 
