@@ -14,12 +14,13 @@ _Please note that each lab participant will have a unique USERNUMBER, which you 
 
 * Step 2: Browse to url for Adobe Marketing Cloud : https://adobesummit2015.marketing.adobe.com/
 
-* Step 3: 
-a) choose “sign in with adobe id” blue button from login page
+* Step 3a) choose “sign in with adobe id” blue button from login page
 
-b) Login using:
+* Step 3b) Login using:
 User Name: labusersummit@gmail.com
-Password: TargetRocks123
+Password: ***
+
+*Note : * Password will be provided to you by your instructor at the lab.
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img1.jpg)
 
