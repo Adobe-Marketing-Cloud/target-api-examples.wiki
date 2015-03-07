@@ -23,13 +23,40 @@ for example : Adobe Summit Lab 2015 – User71
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img2.png)
 
+* Step 4: In this step, we will be adding all the audiences to be used in our activity.
+
 _Create the MOST SPECIFIC audience first in the Experience Targeting activity. This is how the server will evaluates the audiences_
 
-* Step 4: Choose most specific audience - Audience "A: Users that purchased on mobile". 
+* Step 4a: Click "Add Audiences" button, and Choose most specific audience - Audience "A: Users that purchased on mobile". 
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img3.png)
 
-* Step 5: Click add experience and enter the URL to your travel website in the activity URL
+* Step 4b: Click "Add Experience Targeting" button, and then "Add Audiences". Choose the next audience - Audience "B: Users Visiting thru mobile app".
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img3a.png)
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img3b.png)
+
+* Step 4c: Click "Add Experience Targeting" button, and then "Add Audiences". Choose the next audience - Audience "C: Users Visiting thru mobile web".
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img3c.png)
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img3d.png)
+
+
+* Step 4d: Click "Add Experience Targeting" button, and then "Add Audiences". Choose the next audience - Audience "All Visitors".
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img3e.png)
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img3f.png)
+
+Your activity should look like this with all the audiences added:
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img3g.png)
+ 
+Now lets create the experiences for each of our audiences.
+
+* Step 5: Click add experience for the Audience "A: Users that purchased on mobile". Enter the URL to your travel website in the activity URL
 
 `http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html`
 
@@ -58,15 +85,38 @@ Experience A will look like this
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img8.png)
 
-* Step 8: Create the experience for audience "B: Users Visiting thru mobile app" since it is second most specific experience. Choose the offer for Aruba
+* Step 8: Now lets create the experience for audience "B: Users Visiting thru mobile app". Click on "Experience B" to bring up the Visual Experience Composer.
+
+Select premiumReleaseLeft mbox and swap offer to "Aruba, Mobile Native App" offer from Release offers content folder, as shown in these images. 
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img9a.png)
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img9aa.png)
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img9b.png)
+
+Once completed, Experience B will look like this:
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img9.png)
 
-* Step 9: Create the experience for audience "C: Users visiting thru mobile web" and swap the offer for mbox premiumReleaseLeft to Aruba, Mobile Browser offer
+* Step 9: Now, lets create the Experience C. Click on "Experience C" to bring up the Visual Experience Composer.
+Click on the "premiumReleaseLeft" mbox and swap the offer to "Aruba, Mobile Browser" offer, as shown in these images. 
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img10.png)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img10a.png)
 
-* Step 10: Create the experience for audience "All Visitors" for default experience. The end activity diagram result should look the following way:
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img10b.png)
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img10c.png)
+
+Once completed, Experience C will look like this:
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img10d.png)
+
+* Step 10: Now, create the experience for audience "All Visitors" for default experience. Lets not make any changes for the default experience, just click on the Blue button to Save the experience in the Visual Experience Composer.
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img10e.png)
+
+The end activity diagram result should look the following way:
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img12.png)
 
