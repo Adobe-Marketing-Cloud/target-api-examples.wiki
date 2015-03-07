@@ -12,7 +12,7 @@ _Adobe Target does not allow setting a custom function to pass parameters to mbo
 * Step 1: In Chrome browser, browser to the javascript source 
 http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/js/site.js
 
-* Step 2: Note how the method getMbox3rdPartyIdParameter() generates a returns a third party id. This value needs to be passed in the mbox call to Target.
+* Step 2: Note how the method getMbox3rdPartyIdParameter() generates and returns a third party id. This value needs to be passed in the mbox call to Target.
 
 * Step 3: Update mbox.js to invoke this function to pass into mbox call. We will use PostMan to do this.
 Open up postman and Invoke the api “02. Update mbox settings”
@@ -32,9 +32,9 @@ You may also use the API below to download the same:
 
 `GET http://admin10.testandtarget.omniture.com/admin/rest/v1/mboxjs/download?email=labusersummit@gmail.com&password=TargetRocks123&client=adobesummit2015`
 
-* Step 2: Update the mbox.js file in your workspace with the file downloaded above. 
+* Step 2: Normally, you would update the mbox.js file on your site with this new file. In this lab, the website already has this updated mbox.js file  
 
-* Step 3: Reload the page in the Chrome browser and inspect the mbox call, you should see the client id being passed to Adobe Target
+* Step 3: Reload the page in the Chrome browser and inspect the mbox.js content, you should see the client id being passed to Adobe Target”
 
 ## Conclusion
 
