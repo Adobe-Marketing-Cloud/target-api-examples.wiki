@@ -12,31 +12,30 @@ _Please note that each lab participant will have a unique USERNUMBER, which you 
 
 * Step 1: Open Chrome Browser and browse to:  [Travel Demo](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/)
 
-* Step 2: Login to Adobe Target using the following credentials
+* Step 2: Browse to url for Adobe Marketing Cloud : https://adobesummit2015.marketing.adobe.com/
 
-https://adobesummit2015.marketing.adobe.com/
+* Step 3: 
+a) choose “sign in with adobe id” blue button from login page
 
+b) Login using:
 User Name: labusersummit@gmail.com
 Password: TargetRocks123
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img1.jpg)
 
-* Step 3: Click on the “Target” link on left pane, and launch the Target card to see the activities list
+* Step 4: Click on the “Target” link on left pane, and launch the Target card to see the activities list
 
 ##Exercise 2: Your Travel Site - first look.
 
 * Step 1: Browse to the following url:
+`http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html`
 
-http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html
+for example:
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img2.png)
 
-* Step 2: Navigate to the bottom of page and fill form to sign up, use the following user name and password:
-
-User Name: labuser<USERNUMBER>@adobesummit.com
-Password: pass
-
-** The password is not validated **
+* Step 2: Navigate to the bottom of page and fill form to sign up. 
+Enter the username to be "labuser<user number>@adobesummit.com" like labuser1@adobesummit.com, and any text for password.
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img3.png)
 
@@ -54,15 +53,9 @@ Password: pass
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img6.png)
 
-* Step 3: Import the collection for the lab using the url "https://www.getpostman.com/collections/028867f78beb78f19c25"
-
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img7.png)
-
-* Step 4: Run the API “Get mbox settings”
+* Step 3: Run the API “Get mbox settings”
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img8.png)
-
-
 
 
 
