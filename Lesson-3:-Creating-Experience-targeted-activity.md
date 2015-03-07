@@ -38,17 +38,17 @@ http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img4.png)
 
-* Step 5: Since the current Target Activity uses URL targeting by default, we need a way to enter the Activity from the mobile app. To do this, we will bypass the URL targeting by using a mbox parameter to indicate a mobile app.
+* Step 6: Since the current Target Activity uses URL targeting by default, we need a way to enter the Activity from the mobile app. To do this, we will bypass the URL targeting by using a mbox parameter to indicate a mobile app.
 
-* Step 5a) Click on the Globe icon to edit the targeting condition for Activity entry
+* Step 6a) Click on the Globe icon to edit the targeting condition for Activity entry
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img41.png)
 
-* Step 5b) Add mobile mbox parameter to URL targeting as shown below. Set the value to your labuser<USERNUMBER>, for instance labuser17.
+* Step 6b) Add mobile mbox parameter to URL targeting as shown below. Set the value to your labuser<USERNUMBER>, for instance labuser17.
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img5.png)
 
-* Step 6: Create the experience in the Visual experience composer. Select premiumReleaseLeft mbox and swap offer to Cancun offer from Release offers content folder. The release offers folder has already been populated with several offers.
+* Step 7: Create the experience in the Visual experience composer. Select premiumReleaseLeft mbox and swap offer to Cancun offer from Release offers content folder. The release offers folder has already been populated with several offers.
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img6.png)
 
@@ -58,23 +58,23 @@ Experience A will look like this
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img8.png)
 
-* Step 7: Create the experience for audience "B: Users Visiting thru mobile app" since it is second most specific experience. Choose the offer for Aruba
+* Step 8: Create the experience for audience "B: Users Visiting thru mobile app" since it is second most specific experience. Choose the offer for Aruba
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img9.png)
 
-* Step 8: Create the experience for audience "C: Users visiting thru mobile web" and swap the offer for mbox premiumReleaseLeft to Aruba, Mobile Browser offer
+* Step 9: Create the experience for audience "C: Users visiting thru mobile web" and swap the offer for mbox premiumReleaseLeft to Aruba, Mobile Browser offer
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img10.png)
 
-* Step 9: Create the experience for audience "All Visitors" for default experience. The end activity diagram result should look the following way:
+* Step 10: Create the experience for audience "All Visitors" for default experience. The end activity diagram result should look the following way:
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img12.png)
 
-* Step 10: Add Conversion to Metrics as a click from any display mbox.
+* Step 11: Add Conversion to Metrics as a click from any display mbox.
 
-* Step 11: Save and close the activity without any changes to Settings tab. After that activate the activity.
+* Step 12: Save and close the activity without any changes to Settings tab. After that activate the activity.
 
-* Step 12: Fire up the browser and go to your travel website. You should see the experience D corresponding to the “All Visitors” audience.
+* Step 13: Fire up the browser and go to your travel website. You should see the experience D corresponding to the “All Visitors” audience.
 
 ##Conclusion
 
