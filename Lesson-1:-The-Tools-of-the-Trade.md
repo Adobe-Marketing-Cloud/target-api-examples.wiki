@@ -20,7 +20,7 @@ _Please note that each lab participant will have a unique USERNUMBER, which you 
 User Name: labusersummit@gmail.com
 Password: ***
 
-*Note : * Password will be provided to you by your instructor at the lab.
+* _**Note** : Password will be provided to you by your instructor at the lab._
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img1.jpg)
 
@@ -32,6 +32,7 @@ Password: ***
 `http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html`
 
 for example:
+http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img2.png)
 
@@ -57,7 +58,6 @@ Enter the username to be "labuser<user number>@adobesummit.com" like labuser1@ad
 * Step 3: Run the API “Get mbox settings”
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img8.png)
-
 
 
 
