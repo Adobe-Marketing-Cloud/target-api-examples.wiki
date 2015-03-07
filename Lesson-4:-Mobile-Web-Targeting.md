@@ -2,9 +2,29 @@
 
 In this lesson you will create a simple mobile web application that will show experience targeting is working across devices
 
-##Exercise 1:
-Set up mobile app code project in the Android Studio using the Adobe mobile sdk:
-(https://github.com/Adobe-Marketing-Cloud/mobile-services/tree/master/sdks/Android/AdobeMobileLibrary)
+##Exercise 1: Verify mobile web experience in the Mobile browser. Note that you can do this on your own mobile phone, or use the emulator within the Android SDK
+
+* Step 1: Open the Android Sdk, and open the project for <HOME>/target-api-examples/android-sdk
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img0.png)
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img01.png)
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img02.png)
+
+* Step 2: Start the Browser Simulator by cliking on the green "Play" button and browse to your website:
+
+`http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html`
+
+like http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html
+
+* Step 3: Verify that you are seeing the Mobile Web Experience.
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img1.png)
+
+##Exercise 2: Understand mobile app targeting
+
+In this exercise you will be validating native mobile app targeting by looking at the actual mbox request
 
 * Step 1: Open Android Studio, and open the android project located in the folder:
 <HOME>/target-api-examples/android-sdk
@@ -12,23 +32,10 @@ Set up mobile app code project in the Android Studio using the Adobe mobile sdk:
 * Step 2: Update the app.properties in the <PROJECT>/app/assets folder to use your lab user name. This will be passed as a parameter to the mbox calls.
 
 `mbox=premiumReleaseLeft`
-`url=http://scoroi.github.io/adobesummit2015/`
+`url=http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/`
 `nativeAppMboxParameter=nativeMobileApp`
 `nativeAppMboxParameterValue=labuser<USERNUMBER>`
 `purchaseProfileParameter=profile.purchaseOnMobile`
-
-
-* Step 5: Start the Browser Simulator and browse to your website:
-
-http://scoroi.github.io/adobesummit2015/labuser<USERNUMBER>.html.
-
-* Step 6: Verify that you are seeing the Mobile Web Experience.
-
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img1.png)
-
-##Exercise 2: Understand mobile app targeting
-
-In this exercise you will be validating native mobile app targeting by looking at the actual mbox request
 
 * Step 1: Verify Mobile App targeting by issuing a mbox call that simulates Native Mobile App user agent
 
@@ -38,18 +45,18 @@ _NOTE: This particular call has been made via curl because Chrome browser add-on
 
 **API: standard mbox call that simulates mobile app**
 
-`curl 'http://adobesummit2015.tt.omtrdc.net/m2/adobesummit2015/mbox/standard?mboxHost=scoroi.github.io&mboxSession=1423399504966-9534&mbox3rdPartyId=-13127078621&mbox=premiumReleaseLeft&mboxURL=http%3A%2F%2Fscoroi.github.io%2Fadobesummit2015%2Flabuser17.html&mboxVersion=55' -H 'User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 5_0 like Mac OS X) AppleWebKit/534.46 (KHTML, like Gecko) Version/5.1 Mobile/9A334 Safari/7534.48.3'`
+`curl 'http://adobesummit2015.tt.omtrdc.net/m2/adobesummit2015/mbox/standard?mboxHost=adobe-marketing-cloud.github.io&mboxSession=1423399504966-9534&mbox3rdPartyId=-13127078621&mbox=premiumReleaseLeft&mboxURL=http%3A%2F%2Fadobe-marketing-cloud.github.io%2Ftarget-api-examples%2Ftravel-demo%2Flabuser71.html&mboxVersion=55' -H 'User-Agent: Mozilla/5.0 (Linux; U; Android 4.0.3; ko-kr; LG-L160L Build/IML74K) AppleWebkit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30'`
 
 * Step 2: Verify that the response contains the content for “Mobile Browser Audience ( Audience C )
 
 **Response containing audience B - Aruba, Mobile Browser offer:**
 
 
-`var mboxCurrent=mboxFactories.get('default').get('premiumReleaseLeft',-1);mboxCurrent.setEventTime('include.start');document.write('<div style="visibility: hidden; display: none" id="mboxImported-default-premiumReleaseLeft">');document.write('<div id=\"mboxClick-premiumReleaseLeft\" onclick=\"mboxFactories.get(\'default\').getSignaler().signal(\'click\', \'premiumReleaseLeft-clicked\', \'mboxTarget=4362.1541\')\">');document.write('<!-- Offer Id: 8064  --><!-- \n\t\t\t\t\t\t\t    \t{\n\t\t\t\t\t\t\t    \t\t\"imageUrl\": \"images\/cancun.jpg\",\n\t\t\t\t\t\t\t\t\t\t\"offerName\": \"Cancun like never before (Purchase on mobile)\",\n\t\t\t\t\t\t\t\t\t\t\"offerContent\": \"We travel not to escape life, but for life not to escape us. This release is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\"\n\t\t\t\t\t\t\t    \t}\n\t\t\t\t\t\t\t     -->\n<section>\n\t\t\t\t\t\t\t\t\t<a href=\"#\" class=\"image featured\"><img src=\"images\/cancun.jpg\" alt=\"\" \/><\/a>\n\t\t\t\t\t\t\t\t\t<header>\n\t\t\t\t\t\t\t\t\t\t<h3>Cancun like never before (Purchase on mobile)<\/h3>\n\t\t\t\t\t\t\t\t\t<\/header>\n\t\t\t\t\t\t\t\t\t<p>We travel not to escape life, but for life not to escape us. This <a href=\"https:\/\/www.adobe.com\/solutions\/testing-targeting.html#\">release<\/a> is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<\/section>');document.write('<\/div>');document.write('</div>');mboxCurrent.setEventTime('include.end');mboxFactories.get('default').get('premiumReleaseLeft',-1).loaded();mboxFactories.get('default').getPCId().forceId("1214325.21_19");`
+`var mboxCurrent=mboxFactories.get('default').get('premiumReleaseLeft',-1);mboxCurrent.setEventTime('include.start');document.write('<div style="visibility: hidden; display: none" id="mboxImported-default-premiumReleaseLeft">');document.write('<!-- Offer Id: 8487  --><!-- \n{\n\t\"imageUrl\": \"images\/aruba-mobile-browser.jpg\",\n\t\"offerName\": \"Aruba, Mobile Browser\",\n\t\"offerContent\": \"We travel not to escape life, but for life not to escape us. This release is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\"\n}\n-->\n<section>\n<a href=\"#\" class=\"image featured\"><img src=\"images\/aruba-mobile-browser.jpg\" alt=\"\" \/><\/a>\n<header>\n\t<h3>Aruba, Mobile Browser<\/h3>\n<\/header>\n<p>We travel not to escape life, but for life not to escape us. This <a href=\"https:\/\/www.adobe.com\/solutions\/testing-targeting.html#\">release<\/a> is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\t\t\t\t\t\t\t\n<\/section>');document.write('</div>');mboxCurrent.setEventTime('include.end');mboxFactories.get('default').get('premiumReleaseLeft',-1).loaded();mboxFactories.get('default').getPCId().forceId("1423399504966-9534.28_19");`
 
 ##Conclusion
 
-In this exercise you verified that the mobile native app targeting works by issing a command to the edge server simulating an actual native mobile app
+In this exercise you verified that the mobile native app targeting works by issuing a command to the edge server simulating an actual native mobile app
 
 ##Exercise 3: Build native mobile app experience in Android studio
 
