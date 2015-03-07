@@ -31,7 +31,7 @@ You may also use the API below to download the same:
 
 ```bash
  GET http://admin10.testandtarget.omniture.com/admin/rest/v1/mboxjs/download?email=labusersummit@gmail.com&password=TargetRocks123&client=adobesummit2015
-`
+```
 
 * Step 2: Normally, you would update the mbox.js file on your site with this new file. In this lab, the website already has this updated mbox.js file  
 
@@ -41,7 +41,7 @@ You may also use the API below to download the same:
 mboxFactory.prototype._mboxParametersClient = function() {
   return getMbox3rdPartyIdParameter();
 };
-`
+```
 
 * Step 4: Visit the travel page using the mboxDebug option, note there will be a popup that will show the mbox parameters.
  
