@@ -58,15 +58,15 @@ Experience A will look like this
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img8.png)
 
-* Step 7: Create the experience for audience B (native mobile App) since it is second most specific experience. Choose the offer for Aruba
+* Step 7: Create the experience for audience "B: Users Visiting thru mobile app" since it is second most specific experience. Choose the offer for Aruba
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img9.png)
 
-* Step 8: Create the experience for audience C (mobile browser) and swap the offer for mbox premiumReleaseLeft to Aruba, Mobile Browser offer
+* Step 8: Create the experience for audience "C: Users visiting thru mobile web" and swap the offer for mbox premiumReleaseLeft to Aruba, Mobile Browser offer
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img10.png)
 
-* Step 9: By similar steps add All Visitors as the audience D which has the default experience. The end activity diagram result should look the following way:
+* Step 9: Create the experience for audience "All Visitors" for default experience. The end activity diagram result should look the following way:
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img12.png)
 
