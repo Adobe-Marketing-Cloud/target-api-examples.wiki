@@ -95,11 +95,9 @@ Select premiumReleaseLeft mbox and swap offer to "Aruba, Mobile Native App" offe
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img9aa.png)
 
+Experience B should look like this:
+
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img9b.png)
-
-Once completed, Experience B will look like this:
-
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img9.png)
 
 * Step 9: Now, lets create the Experience C. Click on "Experience C" to bring up the Visual Experience Composer.
 Click on the "premiumReleaseLeft" mbox and swap the offer to "Aruba, Mobile Browser" offer, as shown in these images. 
