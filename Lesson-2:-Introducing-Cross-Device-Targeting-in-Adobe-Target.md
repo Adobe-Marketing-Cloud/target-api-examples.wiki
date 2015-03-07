@@ -34,13 +34,26 @@ You may also use the API below to download the same:
 
 * Step 2: Normally, you would update the mbox.js file on your site with this new file. In this lab, the website already has this updated mbox.js file  
 
-* Step 3: Reload the page in the Chrome browser and inspect the mbox.js content, you should see the client id being passed to Adobe Target”
+* Step 3: Browse to the url [http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/js/mbox.js](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/js/mbox.js) to inspect the mbox.js content and review the method below :
+
+`mboxFactory.prototype._mboxParametersClient = function() {`
+  `return getMbox3rdPartyIdParameter();`
+`};`
+
+* Step 4: Visit the travel page using the mboxDebug option, note there will be a popup that will show the mbox parameters.
+ 
+http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html?mboxDebug=1
+
+for example:
+http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html?mboxDebug=1
+ 
+You should see the client id being passed to Adobe Target.
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson2_img3.png)
 
 ## Conclusion
 
 In this lesson you learnt how Target manages Visitor Profiles and sessions. We learnt how to look up the visitor profile using the Profile APIs. We also learnt the concept of a third party id, and how we can pass in this id from your site using mbox.js. 
 
 Next you will be learning how to actually use Adobe Target to deliver content to this website using the client id and other parameters 
-
-
 
