@@ -1,6 +1,6 @@
 ##Objective:
 
-In this lesson you will create a simple mobile web application that will show experience targeting is working across devices
+In this lesson you will verify that the correct experience is being delivered for a Mobile Web visitor, in addition we will introduce you to the Adobe Mobile SDK and create a simple app to verify the Mobile App experience.
 
 ##Exercise 1: Verify mobile web experience in the Mobile browser. 
 Note that you can do this on your own mobile phone ( recommended ), or use the emulator within the Android SDK
