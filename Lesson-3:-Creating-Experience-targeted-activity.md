@@ -10,27 +10,37 @@ We will using 2 pre defined audiences in target standard and set up experiences 
 
 ##Exercise 1: 
 
-* Step 1: Create Activity
+* Step 1: Navigate to [https://adobesummit2015.marketing.adobe.com/content/mac/adobesummit2015/target/activities.html](https://adobesummit2015.marketing.adobe.com/content/mac/adobesummit2015/target/activities.html)
+
+* Step 2: Create Activity
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img1.png)
 
-* Step2: Enter Activity Name – ensure that you create it using the name : Adobe Summit Lab 2015 – User<USERNUMBER>
+Note: If you see a Load unsafe script, press ok.
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img0.png)
+
+* Step 3: Enter Activity Name – ensure that you create it using the name : Adobe Summit Lab 2015 – User<USERNUMBER>
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img2.png)
 
 _Create the MOST SPECIFIC audience first in the Experience Targeting activity. This is how the server will evaluates the audiences_
 
-* Step 3: Choose most specific audience - Audience A (Purchased on mobile).  We will be using the pre created audience “Users that purchased from mobile”
+* Step 4: Choose most specific audience - Audience A (Purchased on mobile).  We will be using the pre created audience “Users that purchased from mobile”
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img3.png)
 
-* Step 4: Click add experience and enter the URL to your travel website in the activity URL
+* Step 5: Click add experience and enter the URL to your travel website in the activity URL
 
-http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html
+`http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html`
+
+for example : 
+http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img4.png)
 
-* Step 5: Add mobile mbox parameter to URL targeting to bypass Mobile SDK limitation for sending mboxURL, set the value to your labuser$USERNUMBER, for instance labuser17 (this is needed in order not to conflict with rest of activities)
+* Step 5: 
+Add mobile mbox parameter to URL targeting to bypass Mobile SDK limitation for sending mboxURL, set the value to your labuser$USERNUMBER, for instance labuser17 (this is needed in order not to conflict with rest of activities)
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img5.png)
 
@@ -67,7 +77,6 @@ Experience A will look like this
 ##Conclusion
 
 In this lesson we learnt how to create an Experience Targeted Activity that can be used to target the same visitor across devices.
-
 
 
 
