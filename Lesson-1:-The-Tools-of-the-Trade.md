@@ -34,6 +34,7 @@ Password: ***
 for example:
 http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html
 
+On the site you will see three mbox locations as shown in the image below, which will be delivering targeted content to:
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img2.png)
 
 * Step 2: Navigate to the bottom of page and fill form to sign up. 
