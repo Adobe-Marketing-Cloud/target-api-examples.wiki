@@ -16,7 +16,7 @@ We will using 2 pre defined audiences in target standard and set up experiences 
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img1.png)
 
-Note: If you see a Load unsafe script, press ok.
+Note: If you see a Load unsafe script dialog box, press "Done".
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img0.png)
 
@@ -39,8 +39,13 @@ http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img4.png)
 
-* Step 5: 
-Add mobile mbox parameter to URL targeting to bypass Mobile SDK limitation for sending mboxURL, set the value to your labuser$USERNUMBER, for instance labuser17 (this is needed in order not to conflict with rest of activities)
+* Step 5: Since the current Target Activity uses URL targeting by default, we need a way to enter the Activity from the mobile app. To do this, we will bypass the URL targeting by using a mbox parameter to indicate a mobile app.
+
+* Step 5a) Click on the Globe icon to edit the targeting condition for Activity entry
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img4-1.png)
+
+* Step 5b) Add mobile mbox parameter to URL targeting as shown below. Set the value to your labuser<USERNUMBER>, for instance labuser17.
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img5.png)
 
