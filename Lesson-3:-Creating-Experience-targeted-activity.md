@@ -124,11 +124,15 @@ The end activity diagram result should look the following way:
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img13.png)
 
-* Step 12: Save and close the activity without any changes to Settings tab. After that activate the activity.
+* Step 12: Save and close the activity without any changes to Settings tab. 
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img14.png)
 
-* Step 13: Fire up the browser and go to your travel website. You should see the experience D corresponding to the “All Visitors” audience showing the "Fiji" experience.
+* Step 13: Click on the blue Activate button
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img14a.png)
+
+* Step 14: Fire up the browser and go to your travel website. You should see the experience D corresponding to the “All Visitors” audience showing the "Fiji" experience.
 
 `http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html`
 
