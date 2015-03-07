@@ -74,10 +74,6 @@ Experience A will look like this
 
 * Step 11: Save and close the activity without any changes to Settings tab. After that activate the activity.
 
-Your activity will now contain the experiences as shown here
-
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img12.png)
-
 * Step 12: Fire up the browser and go to your travel website. You should see the experience D corresponding to the “All Visitors” audience.
 
 ##Conclusion
