@@ -86,7 +86,8 @@ Contents of Native mobile app offer
 
 * Step 6: Open the TargetExperience.java file. Edit the fetchAndSetExperience method to look like this
 
-```private void fetchAndSetExperience(Properties appProperties,
+```java 
+    private void fetchAndSetExperience(Properties appProperties,
                                    Map<String, Object> additionalParameters) {
     Target.clearCookies();
     final String url = appProperties.getProperty("url");
