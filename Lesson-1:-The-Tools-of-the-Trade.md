@@ -57,7 +57,7 @@ PostMan is a useful Chrome browser plugin that can be used to exercise REST api 
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img6.png)
 
-* Step 3: Run the API “Get mbox settings”
+* Step 3: Select the entry for “Get mbox settings” and click "Send"
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img8.png)
 
