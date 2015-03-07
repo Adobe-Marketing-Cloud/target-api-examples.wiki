@@ -29,6 +29,8 @@ _Create the MOST SPECIFIC audience first in the Experience Targeting activity. T
 
 * Step 4a: Click "Add Audiences" button, and Choose most specific audience - Audience "A: Users that purchased on mobile". 
 
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img3-1.png)
+
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img3.png)
 
 * Step 4b: Click "Add Experience Targeting" button, and then "Add Audiences". Choose the next audience - Audience "B: Users Visiting thru mobile app".
