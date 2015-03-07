@@ -2,10 +2,18 @@
 
 In this lesson you will verify that the correct experience is being delivered for a Mobile Web visitor, in addition we will introduce you to the Adobe Mobile SDK and create a simple app to verify the Mobile App experience.
 
-##Exercise 1: Verify mobile web experience in the Mobile browser. 
-Note that you can do this on your own mobile phone ( recommended ), or use the emulator within the Android SDK
+##Exercise 1: Verify mobile web experience in a Mobile browser 
 
-* Step 1: Open the Android Sdk, and open the project for <HOME>/target-api-examples/android-sdk
+* Step 1 : Verify this either by visiting the following URL in your mobile browser (A), by running the Android Device Emulator (B). 
+
+* Case A: In your mobile browser visit the following url:
+`http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html`
+
+like http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html
+
+* Case B: To use the Device Emulator, follow these steps
+
+* Step B1: Open the Android Sdk, and open the project for <HOME>/target-api-examples/android-sdk
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img0.png)
 
@@ -13,17 +21,17 @@ Note that you can do this on your own mobile phone ( recommended ), or use the e
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img02.png)
 
-* Step 2: Start the Browser Simulator by cliking on the green "Play" button and browse to your website:
+* Step B2: Start the Browser Simulator by clicking on the green "Play" button and browse to your website:
 
 `http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html`
 
 like http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html
 
-* Step 3: Verify that you are seeing the Mobile Web Experience.
+* Step B3: Verify that you are seeing the Mobile Web Experience.
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img1.png)
 
-* Step 4: Optionally, you can also use curl from a terminal window to simulate the call from mobile browser by passing in a user agent.
+* Step 2: Use curl from a terminal window to simulate the call from mobile browser by passing in a user agent.
 
 **API: standard mbox call that simulates mobile web browser**
 
