@@ -62,4 +62,8 @@ PostMan is a useful Chrome browser plugin that can be used to exercise REST api 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img8.png)
 
 
+## Conclusion
+
+You are now ready with all the tools needed for the rest of the lab.
+
 
