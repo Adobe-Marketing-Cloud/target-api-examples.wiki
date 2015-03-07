@@ -21,12 +21,13 @@ Note: If you see a Load unsafe script dialog box, press "Done".
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img0.png)
 
 * Step 3: Enter Activity Name – ensure that you create it using the name : Adobe Summit Lab 2015 – User<USERNUMBER>
+for example : Adobe Summit Lab 2015 – User71
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img2.png)
 
 _Create the MOST SPECIFIC audience first in the Experience Targeting activity. This is how the server will evaluates the audiences_
 
-* Step 4: Choose most specific audience - Audience A (Purchased on mobile).  We will be using the pre created audience “Users that purchased from mobile”
+* Step 4: Choose most specific audience - Audience "A: Users that purchased on mobile". 
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img3.png)
 
@@ -43,7 +44,7 @@ http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71
 
 * Step 5a) Click on the Globe icon to edit the targeting condition for Activity entry
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img4-1.png)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img41.png)
 
 * Step 5b) Add mobile mbox parameter to URL targeting as shown below. Set the value to your labuser<USERNUMBER>, for instance labuser17.
 
@@ -82,7 +83,6 @@ Experience A will look like this
 ##Conclusion
 
 In this lesson we learnt how to create an Experience Targeted Activity that can be used to target the same visitor across devices.
-
 
 
 
