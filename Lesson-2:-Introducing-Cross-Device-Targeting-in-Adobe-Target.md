@@ -42,7 +42,7 @@ You may also use the API below to download the same:
 
 * Step 4: Visit the travel page using the mboxDebug option, note there will be a popup that will show the mbox parameters.
  
-http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html?mboxDebug=1
+`http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html?mboxDebug=1`
 
 for example:
 http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html?mboxDebug=1
