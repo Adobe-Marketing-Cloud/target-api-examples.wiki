@@ -38,7 +38,7 @@ On the site you will see three mbox locations as shown in the image below, which
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img2.png)
 
 * Step 2: Navigate to the bottom of page and fill form to sign up. 
-Enter the username to be > labuser<user number>@adobesummit.com like labuser1@adobesummit.com, and any text for password.
+Enter the username to be `labuser<USERNUMBER>@adobesummit.com` like labuser1@adobesummit.com, and any text for password.
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img3.png)
 
