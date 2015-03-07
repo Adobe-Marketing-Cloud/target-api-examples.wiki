@@ -122,13 +122,24 @@ The end activity diagram result should look the following way:
 
 * Step 11: Add Conversion to Metrics as a click from any display mbox.
 
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img13.png)
+
 * Step 12: Save and close the activity without any changes to Settings tab. After that activate the activity.
 
-* Step 13: Fire up the browser and go to your travel website. You should see the experience D corresponding to the “All Visitors” audience.
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img14.png)
+
+* Step 13: Fire up the browser and go to your travel website. You should see the experience D corresponding to the “All Visitors” audience showing the "Fiji" experience.
+
+`http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html`
+
+for example : 
+http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img15.png)
 
 ##Conclusion
 
-In this lesson we learnt how to create an Experience Targeted Activity that can be used to target the same visitor across devices.
+In this lesson we learnt how to create an Experience Targeted Activity that can be used to target the same visitor across devices. 
 
 
 
