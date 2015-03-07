@@ -2,7 +2,8 @@
 
 In this lesson you will create a simple mobile web application that will show experience targeting is working across devices
 
-##Exercise 1: Verify mobile web experience in the Mobile browser. Note that you can do this on your own mobile phone, or use the emulator within the Android SDK
+##Exercise 1: Verify mobile web experience in the Mobile browser. 
+Note that you can do this on your own mobile phone ( recommended ), or use the emulator within the Android SDK
 
 * Step 1: Open the Android Sdk, and open the project for <HOME>/target-api-examples/android-sdk
 
