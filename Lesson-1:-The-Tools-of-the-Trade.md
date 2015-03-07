@@ -42,7 +42,7 @@ Enter the username to be `labuser<USERNUMBER>@adobesummit.com` like labuser1@ado
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img3.png)
 
-* Step 3: Note the Id that is returned, this will be used in later portions of this session:
+* Step 3: Note that the ID that is returned will be the third party id that is used for the rest of the lab exercises.
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img4.png)
 
