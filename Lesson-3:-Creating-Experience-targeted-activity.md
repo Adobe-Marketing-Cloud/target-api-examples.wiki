@@ -110,7 +110,7 @@ Click on the "premiumReleaseLeft" mbox and swap the offer to "Aruba, Mobile Brow
 
 Once completed, Experience C will look like this:
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img10d.png)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img10c1.png)
 
 * Step 10: Now, create the experience for audience "All Visitors" for default experience. Lets not make any changes for the default experience, just click on the Blue button to Save the experience in the Visual Experience Composer.
 
