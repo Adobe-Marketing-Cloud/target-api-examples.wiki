@@ -132,7 +132,7 @@ The end activity diagram result should look the following way:
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img14a.png)
 
-* Step 14: Fire up the browser and go to your travel website. You should see the experience D corresponding to the “All Visitors” audience showing the "Fiji" experience.
+* Step 14: Fire up the browser and go to your travel website. You should see the experience D corresponding to the “All Visitors” audience showing the "Fiji" offer which is the default experience.
 
 `http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html`
 
