@@ -9,7 +9,7 @@ _Adobe Target does not allow setting a custom function to pass parameters to mbo
 
 ## Exercise 1: Passing Third party Id to Adobe Target from Travel site
 
-* Step 1: In Chrome browser, browser to the javascript source 
+* Step 1: In the Chrome browser, navigate to the javascript source 
 http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/js/site.js
 
 * Step 2: Note how the method getMbox3rdPartyIdParameter() generates and returns a third party id. This value needs to be passed in the mbox call to Target.
