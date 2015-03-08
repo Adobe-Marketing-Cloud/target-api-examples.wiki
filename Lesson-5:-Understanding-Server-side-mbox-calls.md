@@ -68,7 +68,7 @@ Lets see this api call in action by using the "PostMan" plugin in the chrome bro
 ```
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img2.png)
 
-* Step 4: Now, lets make a server call to simulate a purchase. This will be achieved by sending custom profile attribute "purchaseOnMobile" in the server side call. As result user will qualify for audience A (Users that purchased from mobile) - Cancun offer.
+* Step 5: Now, lets make a server call to simulate a purchase. This will be achieved by sending custom profile attribute "purchaseOnMobile" in the server side call. As result user will qualify for audience A (Users that purchased from mobile) - Cancun offer.
 
 The request payload looks like this:
 ```json
@@ -107,5 +107,5 @@ The response will be for the Cancun offer since the profile contains the purchas
 
 _**Note**: Now your visitor profile referred to by your thirdparty id has recorded a purchase from the Mobile app – so you should see the corresponding experience when we refresh your browser using the same third party id._
 
-* Step 5: Refresh your browser after a few minutes, to see the new experience that is shown for visitors after mobile app purchase.
+* Step 6: Refresh your browser after a few minutes, to see the new experience that is shown for visitors after mobile app purchase.
 
