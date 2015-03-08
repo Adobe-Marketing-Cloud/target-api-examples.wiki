@@ -171,8 +171,12 @@ This will return the same mbox3rdPartyId as what we received when logging in the
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img5.png)
 
+Now you will see the "Aruba, Native App" offer on your mobile app.
+
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img6.png)
 
-* Step 7 : Press on "Buy now" button in mobile app and visualize the audience A experience - Cancun offer:
+* Step 7 : In order to get your visitor to see the "Experience A" for Users who have purchased from mobile, lets click on "Buy Now". Note that when this is done, a mbox call is sent to Adobe Target with a profile parameter that updates the Visitor's audience to be that of "Users purchasing in mobile app"
+
+Press on "Buy now" button in mobile app and visualize the audience A experience - Cancun offer:
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img7.png)
