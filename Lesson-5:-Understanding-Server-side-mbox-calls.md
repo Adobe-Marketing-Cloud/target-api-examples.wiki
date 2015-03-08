@@ -89,7 +89,8 @@ The request payload looks like this:
 }
 ```
 
-In PostMan Locate the call titled **05. Server side mbox call that add profile attributes** and click "Send"
+In Postman locate the call titled **05. Server side mbox call that add profile attributes**.
+Make sure you update the USERNUMBER and thirdPartyId in the request payload and click "Send"
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img3.png)
 
@@ -111,4 +112,4 @@ _**Note**: Now your visitor profile referred to by your thirdparty id has record
 
 ## Conclusion
 
-In this lesson we learnt how to use the server side delivery apis to enable mbox calls.
+In this lesson we learnt how the Adobe Target Server side delivery calls are used. The same call could be made from a custom application to integrate Adobe Target wherever testing is needed.
