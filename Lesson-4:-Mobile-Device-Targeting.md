@@ -179,7 +179,8 @@ Now you will see the "Aruba, Native App" offer on your mobile app.
 
 Press on "Buy now" button in mobile app and visualize the audience A experience - Cancun offer:
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img7.png)
+[[ http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img7.png | height = 350px ]]
+
 
 ## Conclusion
 
