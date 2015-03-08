@@ -30,7 +30,7 @@ Password: ***
 
 ##Exercise 2: Your Travel Site - first look.
 
-In this exercise, you will familiarize yourself with the example Travel Site will we be using throughout this lab. Travel Site has already been instrumented with Target code for your convenience.
+In this exercise, you will familiarize yourself with the example Travel Site that we will be using throughout this lab. Travel Site has already been instrumented with Target code for your convenience.
 
 * Step 1: Browse to the following url:
 `http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html`
