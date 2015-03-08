@@ -93,13 +93,12 @@ _Note: This offer contains both HTML markup and JSON payload in it. The HTML mar
 ```
 
 * Step 4: Fire up the Android Studio from the Dock, and open the example project located in the folder:
-<HOME>/target-api-examples/android-sdk
+`<HOME>/target-api-examples/android-sdk`
 
 * Step 5: The mobile app reads a set of default configurations from a file called "app.properties" to personalize it for each lab user. Lets update the app.properties in the <PROJECT>/app/assets folder to use your lab user name. 
 
-In the Android SDK project, browser to the path <PROJECT>/app/assets as shown here
-
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img31.png)
+In the Android SDK project, browse to the path `<PROJECT>/app/assets` as shown here
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img3-1.png)
 
 ```code
 mbox=premiumReleaseLeft
@@ -109,44 +108,65 @@ nativeAppMboxParameterValue=labuser<USERNUMBER>
 purchaseProfileParameter=profile.purchaseOnMobile
 ```
 
-* Step 6: Open the TargetExperience.java file. Edit the fetchAndSetExperience method to look like this
+* Step 6: Now browse to the path `<PROJECT>/app/java/com.example.scoroi.adobesummit/TargetExperience.java`
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img32.png)
+
+* Step 7: Open the TargetExperience.java file. Review the source code of the method "fetchAndSetExperience".
+Notice how the Target mbox call is invoked using the Mobile SDK from a native app using the following steps:
+
+* Read the app.properties file to fetch the default configurations
+* Build the Mbox paramater request from the configuration that were read
+* Use the Adobe Mobile SDK api to make the mbox call
+* Read the JSON payload returned from the Target server to determine the offerName and Image url
+* Download the Image from the url and set the Name and Image to be displayed in the Mobile UI.
 
 ```java 
     private void fetchAndSetExperience(Properties appProperties,
-                                   Map<String, Object> additionalParameters) {
-    Target.clearCookies();
-    final String url = appProperties.getProperty("url");
-    String mbox = appProperties.getProperty("mbox");
-    String nativeAppMboxParameter = appProperties.getProperty("nativeAppMboxParameter");
-    Map<String, Object> parameters = new HashMap<>();
-    parameters.put(nativeAppMboxParameter, "true");
-    parameters.put("mbox3rdPartyId", getMbox3rdPartyId());
-    for (Map.Entry<String, Object> parameterEntry : additionalParameters.entrySet()) {
-        parameters.put(parameterEntry.getKey(), parameterEntry.getValue());
-    }
-    TargetLocationRequest locationRequest = Target.createRequest(mbox, url, parameters);
-    final TargetExperience targetExperience = this;
-    Target.loadRequest(locationRequest, new Target.TargetCallback<String>() {
-        @Override
-        public void call(final String content) {
-            targetExperience.runOnUiThread(new Runnable() {
-                @Override
-                public void run() {
-                    MobilePayload mobilePayload = getMobilePayload(content);
-                    new DownloadImageTask(experienceImage).execute(url + mobilePayload.getImageUrl());
-                    offerName.setText(mobilePayload.getOfferName());
-                    offerContent.setText(mobilePayload.getOfferContent());
-                }
-            });
-        }
-    });
-}`
+                                       Map<String, Object> additionalParameters) {
+        Target.clearCookies();
 
-* Step 4: Now hit the Green Play button to compile and run the emulator
+        final String url = appProperties.getProperty("url");
+        String mbox = appProperties.getProperty("mbox");
+        String nativeAppMboxParameter = appProperties.getProperty("nativeAppMboxParameter");
+        String nativeAppMboxValue = appProperties.getProperty("nativeAppMboxParameterValue");
+
+        Map<String, Object> parameters = new HashMap<>();
+        parameters.put(nativeAppMboxParameter, nativeAppMboxValue);
+        parameters.put("mbox3rdPartyId", getMbox3rdPartyId());
+        for (Map.Entry<String, Object> parameterEntry : additionalParameters.entrySet()) {
+            parameters.put(parameterEntry.getKey(), parameterEntry.getValue());
+        }
+
+        TargetLocationRequest locationRequest = Target.createRequest(mbox, url, parameters);
+
+        final TargetExperience targetExperience = this;
+        Target.loadRequest(locationRequest, new Target.TargetCallback<String>() {
+            @Override
+            public void call(final String content) {
+                targetExperience.runOnUiThread(new Runnable() {
+                    @Override
+                    public void run() {
+                        MobilePayload mobilePayload = getMobilePayload(content);
+                        new DownloadImageTask(experienceImage).execute(url + mobilePayload.getImageUrl());
+                        offerName.setText(mobilePayload.getOfferName());
+                        offerContent.setText(mobilePayload.getOfferContent());
+                    }
+                });
+            }
+        });
+    }
+```
+
+* Step 8: Now hit the Green Play button to compile and run the emulator
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img4.png)
 
-* Step 5: In Android simulator login via mobile app (Android Summit) in order to receive your mbox3rdPartyId and then receive mobile app targeted experience on next screen
+* Step 9: In Android simulator login via mobile app (Android Summit). Enter the username to be labuser<USERNUMBER>@adobesummit.com like labuser1@adobesummit.com and any text for password.
+
+This will return the same mbox3rdPartyId as what we received when logging in the web browser, since the same email address was used. 
+
+**Note: This thirdPartyId is sent to Target in the mbox call to ensure that we have the same visitor profile targeted when we visit from the mobile app, as the web browser.**
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img5.png)
 
