@@ -7,6 +7,17 @@ For reference please review [https://marketing.adobe.com/developer/documentation
 
 In this lesson we will learn how to use the server side delivery api to look at the content of our Lab activity.
 
+**Note** For this lesson, we will be working with your thirdpartyId, please visit your Travel website 
+
+`http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html` 
+
+For example: [http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html)
+
+Now scroll down to see your third party id.
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson6_img0.png)
+
+
 ##Exercise 1: Running Server side delivery api
 
 For our activity we will simulate a server side POST request to the following url:
