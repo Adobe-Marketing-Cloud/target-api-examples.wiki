@@ -4,9 +4,10 @@ In this lesson we will learn how to use profile api to inspect and update profil
 For this lesson, we will be working with your thirdpartyId, please visit your Travel website 
 
 `http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html` 
-for example [http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html)
 
-Now Scroll down to see your third party id.
+For example: [http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html)
+
+Now scroll down to see your third party id.
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson6_img0.png)
 
