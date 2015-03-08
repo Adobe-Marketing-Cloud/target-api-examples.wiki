@@ -10,7 +10,7 @@ _Please note that each lab participant will have a unique USERNUMBER, which you 
 
 ##Exercise 1: Adobe Target – a quick intro
 
-In this exercise, you will be familiarize yourself with Adobe Target's UI. You will log into the Adobe Marketing Cloud and access Adobe Target to view a list of activities. 
+In this exercise, you will familiarize yourself with Adobe Target's UI. You will log into the Adobe Marketing Cloud and access Adobe Target to view a list of activities. 
 
 * Step 1: Open Chrome Browser and browse to:  [http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/)
 
