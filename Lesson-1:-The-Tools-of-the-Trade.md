@@ -10,6 +10,8 @@ _Please note that each lab participant will have a unique USERNUMBER, which you 
 
 ##Exercise 1: Adobe Target – a quick intro
 
+In this exercise, you will be familiarize yourself with Adobe Target's UI. You will log into the Adobe Marketing Cloud and access Adobe Target to view a list of activities. 
+
 * Step 1: Open Chrome Browser and browse to:  [http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/)
 
 * Step 2: Browse to url for Adobe Marketing Cloud : https://adobesummit2015.marketing.adobe.com/
@@ -27,6 +29,8 @@ Password: ***
 * Step 4: Click on the “Target” link on left pane. After clicking the "Target" link you will see a "Target" card in the main pane. Please click the "Target" card to see the list of activities.
 
 ##Exercise 2: Your Travel Site - first look.
+
+In this exercise, you will familiarize yourself with example Travel Site will we be using throughout this lab. Travel Site has already been instrumented with Target code for your convenience.
 
 * Step 1: Browse to the following url:
 `http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html`
@@ -47,6 +51,8 @@ Enter the username to be `labuser<USERNUMBER>@adobesummit.com` like labuser1@ado
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img4.png)
 
 ##Exercise 3: Chrome Browser Tools : Using PostMan plugin to see APIs in action
+
+In Exercise 3, you will get familiar with PostMan and Target APIs.
 
 PostMan is a useful Chrome browser plugin that can be used to exercise REST api calls. We will be using this tool throughout this lab to test out various Target APIs.
 * Step 1: Click on the PostMan Icon on the Chrome browser toolbar, or access from Plugins
