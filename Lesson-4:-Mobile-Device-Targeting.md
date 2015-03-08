@@ -29,7 +29,7 @@ like http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labu
 
 * Step B3: Verify that you are seeing the Mobile Web Experience.
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img1.png)
+[[ http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img1.png | height = 350px ]]
 
 * Step 2: Now lets invoke the mbox call via API to validate the same result. To do this we will use the unix command "curl" to simulate a mobile web browser by passing in the appropriate user agent.
 
@@ -98,7 +98,7 @@ _Note: This offer contains both HTML markup and JSON payload in it. The HTML mar
 * Step 5: The mobile app reads a set of default configurations from a file called "app.properties" to personalize it for each lab user. Lets update the app.properties in the <PROJECT>/app/assets folder to use your lab usernumber. 
 
 In the Android SDK project, browse to the path `<PROJECT>/app/assets` as shown here
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img3-1.png)
+[[ http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img3-1.png | height = 450px ]]
 
 The content of the app.properties file looks like, be sure to replace the `<USERNUMBER>` with your lab user number.
 ```code
@@ -111,7 +111,7 @@ purchaseProfileParameter=profile.purchaseOnMobile
 
 * Step 6: Now browse to the path `<PROJECT>/app/java/com.example.scoroi.adobesummit/TargetExperience.java`
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img32.png)
+[[ http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img32.png | height = 450px ]]
 
 * Step 7: Open the TargetExperience.java file. Review the source code of the method "fetchAndSetExperience".
 Notice how the Target mbox call is invoked using the Mobile SDK from a native app using the following steps:
@@ -169,11 +169,11 @@ This will return the same mbox3rdPartyId as what we received when logging in the
 
 **Note: This thirdPartyId is sent to Target in the mbox call to ensure that we have the same visitor profile targeted when we visit from the mobile app, as the web browser.**
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img5.png)
+[[ http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img5.png | height = 350px ]]
 
 Now you will see the "Aruba, Native App" offer on your mobile app.
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img6.png)
+[[ http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img6.png | height = 350px ]]
 
 * Step 7 : In order to get your visitor to see the "Experience A" for Users who have purchased from mobile, lets click on "Buy Now". Note that when this is done, a mbox call is sent to Adobe Target with a profile parameter that updates the Visitor's audience to be that of "Users purchasing in mobile app"
 
