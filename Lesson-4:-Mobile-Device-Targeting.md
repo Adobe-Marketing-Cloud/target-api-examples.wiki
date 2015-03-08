@@ -95,11 +95,12 @@ _Note: This offer contains both HTML markup and JSON payload in it. The HTML mar
 * Step 4: Fire up the Android Studio from the Dock, and open the example project located in the folder:
 `<HOME>/target-api-examples/android-sdk`
 
-* Step 5: The mobile app reads a set of default configurations from a file called "app.properties" to personalize it for each lab user. Lets update the app.properties in the <PROJECT>/app/assets folder to use your lab user name. 
+* Step 5: The mobile app reads a set of default configurations from a file called "app.properties" to personalize it for each lab user. Lets update the app.properties in the <PROJECT>/app/assets folder to use your lab usernumber. 
 
 In the Android SDK project, browse to the path `<PROJECT>/app/assets` as shown here
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img3-1.png)
 
+The content of the app.properties file looks like, be sure to replace the `<USERNUMBER>` with your lab user number.
 ```code
 mbox=premiumReleaseLeft
 url=http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/
@@ -162,7 +163,7 @@ Notice how the Target mbox call is invoked using the Mobile SDK from a native ap
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img4.png)
 
-* Step 9: In Android simulator login via mobile app (Android Summit). Enter the username to be labuser<USERNUMBER>@adobesummit.com like labuser1@adobesummit.com and any text for password.
+* Step 9: In Emulator, login via the mobile app (Android Summit). Enter the username to be labuser<USERNUMBER>@adobesummit.com like labuser1@adobesummit.com and any text for password.
 
 This will return the same mbox3rdPartyId as what we received when logging in the web browser, since the same email address was used. 
 
