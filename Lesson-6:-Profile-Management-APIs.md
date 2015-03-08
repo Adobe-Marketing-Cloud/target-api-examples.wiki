@@ -63,9 +63,9 @@ The aim of this step is to show how to update user context profile using profile
 
 In our current situation, we had just 1 profile to update - so the Profile Update rest call was able to used for that easily. In case you have several profiles to update at the same time, it would not be scalable to call profile update each time. We have the "Bulk Profile update" API for this situation. The Bulk profile update has the following benefits:
 
-1/ Can update upto 500,000 profiles in a single batch file ( Max file size is 60 MB )
-2/ Supports thirdPartyId as well as mboxPCId.
-3/ Provides a status with the progress of the update, and they are applied asychronously.
+1. Can update upto 500,000 profiles in a single batch file ( Max file size is 60 MB )
+2. Supports thirdPartyId as well as mboxPCId.
+3. Provides a status with the progress of the update, and they are applied asychronously.
 
 
 
