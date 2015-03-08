@@ -31,66 +31,83 @@ like http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labu
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img1.png)
 
-* Step 2: Use curl from a terminal window to simulate the call from mobile browser by passing in a user agent.
+* Step 2: Now lets invoke the mbox call via API to validate the same result. To do this we will use the unix command "curl" to simulate a mobile web browser by passing in the appropriate user agent.
+
+* Step 2a: Open a Terminal window from your dock.
+
+* Step 2b: Copy the curl command as below. Be sure to edit the lab user number in the command so it matches the targeting for your activity.
 
 **API: standard mbox call that simulates mobile web browser**
 
-`curl 'http://adobesummit2015.tt.omtrdc.net/m2/adobesummit2015/mbox/standard?mboxHost=adobe-marketing-cloud.github.io&mboxSession=1423399504966-9534&mbox3rdPartyId=-13127078621&mbox=premiumReleaseLeft&mboxURL=http%3A%2F%2Fadobe-marketing-cloud.github.io%2Ftarget-api-examples%2Ftravel-demo%2Flabuser71.html&mboxVersion=55' -H 'User-Agent: Mozilla/5.0 (Linux; U; Android 4.0.3; ko-kr; LG-L160L Build/IML74K) AppleWebkit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30'`
+```bash
+curl 'http://adobesummit2015.tt.omtrdc.net/m2/adobesummit2015/mbox/standard?mboxHost=adobe-marketing-cloud.github.io&mboxSession=1423399504966-9534&mbox=premiumReleaseLeft&mboxURL=http%3A%2F%2Fadobe-marketing-cloud.github.io%2Ftarget-api-examples%2Ftravel-demo%2Flabuser71.html&mboxVersion=55' -H 'User-Agent: Mozilla/5.0 (Linux; U; Android 4.0.3; ko-kr; LG-L160L Build/IML74K) AppleWebkit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30'
+```
 
-* Step 5: Verify that the response contains the content for “Mobile Browser Audience ( Audience C )
+* Step 5: Verify that the response contains the content for "C: Users visiting thru mobile web"
 
-**Response containing audience B - Aruba, Mobile Browser offer:**
+**Response containing content for Aruba, Mobile Browser offer:**
 
-`var mboxCurrent=mboxFactories.get('default').get('premiumReleaseLeft',-1);mboxCurrent.setEventTime('include.start');document.write('<div style="visibility: hidden; display: none" id="mboxImported-default-premiumReleaseLeft">');document.write('<!-- Offer Id: 8487  --><!-- \n{\n\t\"imageUrl\": \"images\/aruba-mobile-browser.jpg\",\n\t\"offerName\": \"Aruba, Mobile Browser\",\n\t\"offerContent\": \"We travel not to escape life, but for life not to escape us. This release is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\"\n}\n-->\n<section>\n<a href=\"#\" class=\"image featured\"><img src=\"images\/aruba-mobile-browser.jpg\" alt=\"\" \/><\/a>\n<header>\n\t<h3>Aruba, Mobile Browser<\/h3>\n<\/header>\n<p>We travel not to escape life, but for life not to escape us. This <a href=\"https:\/\/www.adobe.com\/solutions\/testing-targeting.html#\">release<\/a> is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\t\t\t\t\t\t\t\n<\/section>');document.write('</div>');mboxCurrent.setEventTime('include.end');mboxFactories.get('default').get('premiumReleaseLeft',-1).loaded();mboxFactories.get('default').getPCId().forceId("1423399504966-9534.28_19");`
+```javascript
+var mboxCurrent=mboxFactories.get('default').get('premiumReleaseLeft',-1);mboxCurrent.setEventTime('include.start');document.write('<div style="visibility: hidden; display: none" id="mboxImported-default-premiumReleaseLeft">');document.write('<!-- Offer Id: 8487  --><!-- \n{\n\t\"imageUrl\": \"images\/aruba-mobile-browser.jpg\",\n\t\"offerName\": \"Aruba, Mobile Browser\",\n\t\"offerContent\": \"We travel not to escape life, but for life not to escape us. This release is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\"\n}\n-->\n<section>\n<a href=\"#\" class=\"image featured\"><img src=\"images\/aruba-mobile-browser.jpg\" alt=\"\" \/><\/a>\n<header>\n\t<h3>Aruba, Mobile Browser<\/h3>\n<\/header>\n<p>We travel not to escape life, but for life not to escape us. This <a href=\"https:\/\/www.adobe.com\/solutions\/testing-targeting.html#\">release<\/a> is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\t\t\t\t\t\t\t\n<\/section>');document.write('</div>');mboxCurrent.setEventTime('include.end');mboxFactories.get('default').get('premiumReleaseLeft',-1).loaded();mboxFactories.get('default').getPCId().forceId("1423399504966-9534.28_19");
+```
 
 ##Conclusion
 
-In this exercise you verified that the mobile web targeting works.
+In this exercise you verified mobile web targeting for your activity.
 
-##Exercise 3: Build native mobile app experience in Android studio
+##Exercise 3: Build native mobile app in Android studio using Adobe Mobile SDK
 
-Now lets create that native mobile app experience
+Now lets create that native mobile app experience. 
+To get us started, we have created a Android mobile project already integrated with the Adobe Mobile SDK in <HOME>/target-api-examples/android-sdk. The Adobe Mobile SDK provides the required functionality for a mobile app developer to easily invoke the Target mbox calls.
 
-* Step 3: Inspect the Native mobile app offer
+* Step 1: Let's begin by first looking at the Mobile App offer in Target. Navigate to the following link [https://adobesummit2015.marketing.adobe.com/targetassets.html/content/dam/mac/adobesummit2015](https://adobesummit2015.marketing.adobe.com/targetassets.html/content/dam/mac/adobesummit2015)
 
-In Target Standard, click on “Content” menu – and search for “Native mobile application” offer
+* Step 2: Search for "Aruba, Mobile Native App" offer
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img2.png)
 
-Edit the “Aruba, Mobile Native App” offer to inspect it
+* Step 3: Click on the "Aruba, Mobile Native App" offer 
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img3.png)
 
-_Note: The reason we have also added the HTML content is to be able to visualize the offer in Target Standard. The HTML content is ignored, only the JSON payload is used in mobile native app._
+_Note: This offer contains both HTML markup and JSON payload in it. The HTML markup is not used in the mobile app and is present just to preview the offer in Adobe Target. The JSON payload contains the offerName and offerContent attributes which is used to display the content in the mobile app._
 
-Contents of Native mobile app offer
+**Contents of Native mobile app offer**
 
-`<!-- `
-`{`
-	`"imageUrl": "images/aruba-mobile-native.jpg",`
-	`"offerName": "Aruba, Mobile Native App",`
-	`"offerContent": "We travel not to escape life, but for life not to escape us. This release is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue."`
-`}`
-`-->`
-`<section>`
+```html
+<!-- 
+{
+	"imageUrl": "images/aruba-mobile-native.jpg",
+	"offerName": "Aruba, Mobile Native App",
+	"offerContent": "We travel not to escape life, but for life not to escape us. This release is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue."
+}
+-->
+<section>
+<a href="#" class="image featured"><img src="images/aruba-mobile-native.jpg" alt="" /></a>
+<header>
+	<h3>Aruba, Mobile Native App</h3>
+</header>
+<p>We travel not to escape life, but for life not to escape us. This <a href="https://www.adobe.com/solutions/testing-targeting.html#">release</a> is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.							
+</section> 
 
-`<a href="#" class="image featured"><img src="images/aruba-mobile-native.jpg" alt="" /></a>`
-`<header>`
-	`<h3>Aruba, Mobile Native App</h3>`
-`</header>`
-`<p>We travel not to escape life, but for life not to escape us. This <a href="https://www.adobe.com/solutions/testing-targeting.html#">release</a> is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.							`
-`</section>`
+```
 
-* Step 4: Fire up the Android Studio and open the example project located in the folder:
+* Step 4: Fire up the Android Studio from the Dock, and open the example project located in the folder:
 <HOME>/target-api-examples/android-sdk
 
-* Step 5: Update the app.properties in the <PROJECT>/app/assets folder to use your lab user name. This will be passed as a parameter to the mbox calls.
+* Step 5: The mobile app reads a set of default configurations from a file called "app.properties" to personalize it for each lab user. Lets update the app.properties in the <PROJECT>/app/assets folder to use your lab user name. 
 
-`mbox=premiumReleaseLeft`
-`url=http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/`
-`nativeAppMboxParameter=nativeMobileApp`
-`nativeAppMboxParameterValue=labuser<USERNUMBER>`
-`purchaseProfileParameter=profile.purchaseOnMobile`
+In the Android SDK project, browser to the path <PROJECT>/app/assets as shown here
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img31.png)
+
+```code
+mbox=premiumReleaseLeft
+url=http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/
+nativeAppMboxParameter=nativeMobileApp
+nativeAppMboxParameterValue=labuser<USERNUMBER>
+purchaseProfileParameter=profile.purchaseOnMobile
+```
 
 * Step 6: Open the TargetExperience.java file. Edit the fetchAndSetExperience method to look like this
 
