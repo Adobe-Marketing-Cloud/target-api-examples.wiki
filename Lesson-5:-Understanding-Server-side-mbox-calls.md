@@ -1,7 +1,8 @@
 ##Objective
 
 Adobe Target allows mbox calls to originate from a browser, mobile device or even another Server. 
-The "Server Side delivery api" can be used to integrate Adobe Target with any non traditional testing and targeting activity.
+The "Server Side delivery api" can be used to integrate Adobe Target with any server side platform that can make HTTP calls.
+
 For reference please review [https://marketing.adobe.com/developer/documentation/test-target/serverside-delivery](https://marketing.adobe.com/developer/documentation/test-target/serverside-delivery)
 
 In this lesson we will learn how to use the server side delivery api to look at the content of our Lab activity.
