@@ -19,7 +19,7 @@ like http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labu
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img01.png)
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img02.png)
+[[ http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img02.png | height = 350px ]]
 
 * Step B2: Start the Browser Simulator by clicking on the green "Play" button and browse to your website:
 
