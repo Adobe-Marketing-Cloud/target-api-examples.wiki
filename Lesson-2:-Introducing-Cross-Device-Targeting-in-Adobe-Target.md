@@ -4,7 +4,7 @@ In this lesson you will learn about an Experience Targeting Activity. Our goal i
 
 
 ***
-_Adobe Target does not allow setting a custom function to pass parameters to mbox.js. Use the mboxsettings apis to make these types of advanced changes to mbox.js_
+_Adobe Target does not allow setting a custom function to pass parameters to mbox.js. Use the mboxsettings apis to make these types of advanced changes to mbox.js._
 ***
 
 ## Exercise 1: Passing Third party Id to Adobe Target from Travel site
