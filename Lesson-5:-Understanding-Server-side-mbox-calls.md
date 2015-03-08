@@ -20,7 +20,7 @@ Now scroll down to see your third party id.
 
 ##Exercise 1: Running Server side delivery api
 
-For our activity we will simulate a server side POST request to the following url:
+For our activity we will simulate a server side POST request to the following url. 
 
 ```bash
  http://adobesummit2015.tt.omtrdc.net/rest/v1/mbox/315335429-836?client=adobesummit2015
