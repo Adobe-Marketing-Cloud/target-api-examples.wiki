@@ -109,3 +109,6 @@ _**Note**: Now your visitor profile referred to by your thirdparty id has record
 
 * Step 6: Refresh your browser after a few minutes, to see the new experience that is shown for visitors after mobile app purchase.
 
+## Conclusion
+
+In this lesson we learnt how to use the server side delivery apis to enable mbox calls.
