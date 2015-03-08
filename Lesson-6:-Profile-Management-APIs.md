@@ -61,7 +61,13 @@ The aim of this step is to show how to update user context profile using profile
 
 ##Exercise 3: Bulk profile update API
 
-You can use the bulk profile update api to update several profiles at the same time.
+In our current situation, we had just 1 profile to update - so the Profile Update rest call was able to used for that easily. In case you have several profiles to update at the same time, it would not be scalable to call profile update each time. We have the "Bulk Profile update" API for this situation. The Bulk profile update has the following benefits:
+
+1/ Can update upto 500,000 profiles in a single batch file ( Max file size is 60 MB )
+2/ Supports thirdPartyId as well as mboxPCId.
+3/ Provides a status with the progress of the update, and they are applied asychronously.
+
+
 
 Step 1: Using TextEdit, create the a file called "bulkprofile.txt" on your Desktop directory, with the following contents.
 
@@ -80,12 +86,13 @@ batch=thirdPartyId, shippingCountry, visitorType
 curl -X POST --data-binary @~/Desktop/bulkprofile.csv https://adobesummit2015.tt.omtrdc.net/m2/adobesummit2015/profile/batchUpdate -k
 ```
 
-This should return the response:
+This should return the response. Note that "batchId" that is part of the response. This ID identifies this specific set of profiles that were sent for the update using the bulk update api. The batchId can be used to query the status of a batch update for upto 24 hours after a bulk profile update has been submitted.
+
 ```xml
 <response><success>true</success><batchStatus>http://mboxedge19.tt.omtrdc.net/m2/adobesummit2015/profile/batchStatus?batchId=adobesummit2015-890684371&mboxPC=0000000000000-000000.19_17</batchStatus><message>Batch submitted for processing</message></response>
 ```
 
-* Step 4: Check the status, this should go from unknown --> incomplete --> complete
+* Step 4: Check the status, this should go from unknown --> incomplete --> complete, as you check the status mutliple times.
 
 ```bash
 curl -k "http://mboxedge19.tt.omtrdc.net/m2/adobesummit2015/profile/batchStatus?batchId=adobesummit2015-890684371&mboxPC=0000000000000-000000.19_17"
