@@ -180,3 +180,7 @@ Now you will see the "Aruba, Native App" offer on your mobile app.
 Press on "Buy now" button in mobile app and visualize the audience A experience - Cancun offer:
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson4_img7.png)
+
+## Conclusion
+
+In this lesson you learnt how to create a Android mobile app integrating Adobe Target. You also learnt how the thirdPartyId can be used to target the same visitor across multiple devices to deliver a seamless targeting experience.
