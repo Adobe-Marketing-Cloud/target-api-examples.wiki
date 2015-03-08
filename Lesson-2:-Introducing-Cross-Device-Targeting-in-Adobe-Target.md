@@ -17,7 +17,7 @@ http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/js/site.j
 * Step 2: Note how the method getMbox3rdPartyIdParameter() generates and returns a third party id. This value needs to be passed in the mbox call to Target.
 
 * Step 3: Update mbox.js to invoke this function to pass into mbox call. We will use PostMan to do this.
-Open up postman and Invoke the api “02. Update mbox settings”
+Open Postman and invoke the api “02. Update mbox settings”
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson2_img1.png)
 
