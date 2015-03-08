@@ -56,7 +56,7 @@ Lets see this api call in action by using the "PostMan" plugin in the chrome bro
 ```
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img2.png)
 
-* Step 4: Now, lets make a server call to simulate a purchase. This will be achieved by sending custom profile attributes "purchaseOnMobile" via mbox call in a server side call. As result user will qualify for audience A (Users that purchased from mobile) - Cancun offer.
+* Step 4: Now, lets make a server call to simulate a purchase. This will be achieved by sending custom profile attribute "purchaseOnMobile" in the server side call. As result user will qualify for audience A (Users that purchased from mobile) - Cancun offer.
 
 The request payload looks like this:
 ```json
@@ -79,7 +79,7 @@ The request payload looks like this:
 
 In PostMan Locate the call titled **05. Server side mbox call that add profile attributes** and click "Send"
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img4.png)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img3.png)
 
 The response will be for the Cancun offer since the profile contains the purchaseOnMobile parameter.
 
@@ -91,15 +91,9 @@ The response will be for the Cancun offer since the profile contains the purchas
 }
 ```
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img5.png)
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img4.png)
 
 _**Note**: Now your visitor profile referred to by your thirdparty id has recorded a purchase from the Mobile app – so you should see the corresponding experience when we refresh your browser using the same third party id._
 
-* Step 5: Refresh your browser now to see the new experience that is shown for visitors after mobile app purchase.
+* Step 5: Refresh your browser after a few minutes, to see the new experience that is shown for visitors after mobile app purchase.
 
-##Exercise 2: Profile APIs
-
-* Step 4: Inspect your profile to see if the mobile app update has registered, for this you will use the Profile Fetch Api call.
-Locate the call titled “06. View profile by thirdPartyId” in Postman and run it
-
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img3.png)
