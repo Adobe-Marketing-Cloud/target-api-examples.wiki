@@ -1,8 +1,39 @@
 ##Objective
 
-In this lesson we will see how we can make the same call to the activity from a server side mbox api, which can be used from any server side application. We will make a call using the PostMan plugin, but can be done from any application.
+Adobe Target allows mbox calls to originate from a browser, mobile device or even another Server. 
+The "Server Side delivery api" can be used to integrate Adobe Target with any non traditional testing and targeting activity.
+For reference please review [https://marketing.adobe.com/developer/documentation/test-target/serverside-delivery](https://marketing.adobe.com/developer/documentation/test-target/serverside-delivery)
 
-_**Note**: The call here does not contain pcId (tntId) because that is not know on the device. We are relying on mbox3rdPartyId for tracking same user across channels. Usually the users are registered/logged-in in native application and from email/other IDs we can get the appropriate mbox3rdPartyId. In this case we just copied the third party id from web page in order to mimic real authentication in native application. The output belongs to audience B - Aruba offer._
+In this lesson we will learn how to use the server side delivery api to look at the content of our Lab activity.
+
+##Exercise 1: Running Server side delivery api
+
+For our activity we will simulate a server side POST request to the following url:
+
+```bash
+ http://adobesummit2015.tt.omtrdc.net/rest/v1/mbox/315335429-836?client=adobesummit2015
+```
+
+The request url contains a session id and the client code, the rest of the details are passed in the HTTP POST payload as shown below.
+
+```json
+{
+  "mbox" : "premiumReleaseLeft",  
+  "thirdPartyId" : "131270786211",  
+  "requestLocation" : {
+    "pageURL" : "http://adobe-marketing-cloud.github.io/adobesummit2015/labuser17.html",  
+    "impressionId" : "1",
+    "host" : "adobe-marketing-cloud.github.io"
+  },
+  "mboxParameters" : {
+    "nativeMobileApp" : "labuser17"
+  }
+}
+```
+
+The request here does not contain mboxPC because we are relying on mbox3rdPartyId for tracking same user across channels. Usually the users are registered/logged-in in native application and from email/other IDs we can get the appropriate mbox3rdPartyId. 
+
+In this case we just copied the third party id from web page in order to mimic real authentication in native application. The output belongs to audience B - Aruba offer.
 
 * Step 1: Open up the PostMan plugin in Chrome browser
 
