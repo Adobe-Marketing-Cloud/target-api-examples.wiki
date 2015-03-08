@@ -24,7 +24,7 @@ Password: ***
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img1.jpg)
 
-* Step 4: Click on the “Target” link on left pane, and launch the Target card to see the activities list
+* Step 4: Click on the “Target” link on left pane. After clicking the "Target" link you will see a Target card in the main pane. Please click the "Target" card to see the list of activities.
 
 ##Exercise 2: Your Travel Site - first look.
 
