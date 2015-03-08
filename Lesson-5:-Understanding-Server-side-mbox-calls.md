@@ -21,7 +21,7 @@ The request url contains a session id and the client code, the rest of the detai
   "mbox" : "premiumReleaseLeft",  
   "thirdPartyId" : "131270786211",  
   "requestLocation" : {
-    "pageURL" : "http://adobe-marketing-cloud.github.io/adobesummit2015/labuser17.html",  
+    "pageURL" : "http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html",  
     "impressionId" : "1",
     "host" : "adobe-marketing-cloud.github.io"
   },
@@ -33,25 +33,73 @@ The request url contains a session id and the client code, the rest of the detai
 
 The request here does not contain mboxPC because we are relying on mbox3rdPartyId for tracking same user across channels. Usually the users are registered/logged-in in native application and from email/other IDs we can get the appropriate mbox3rdPartyId. 
 
-In this case we just copied the third party id from web page in order to mimic real authentication in native application. The output belongs to audience B - Aruba offer.
+In this case we just copied the third party id from web page in order to mimic real authentication in native application. 
+
+Lets see this api call in action by using the "PostMan" plugin in the chrome browser.
 
 * Step 1: Open up the PostMan plugin in Chrome browser
 
-* Step 2: Locate the call titled **“04. Server side native app call via thirdPartyId”** and run it
+* Step 2: Locate the call titled **“04. Server side native app call via thirdPartyId”** 
+
+* Step 3: Edit the request payload with your specific third-party id
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img1.png)
 
-* Step 3: Make a server side call to simulate a purchase. This will be achieved by sending custom profile attributes "purchaseOnMobile" via mbox call in a server side call. As result user will qualify for audience A (Users that purchased from mobile) - Cancun offer.
+* Step 4: Click "Send" to make the request, you should see the response for the Native Mobile offer because the request contains the "nativeMobileApp" parameter.
 
-Locate the call titled **“05. Server side mbox call that add profile attributes”** and run it
-
+```json
+{
+    "thirdPartyId": "131270786211",
+    "content": "<!-- \n{\n\t\"imageUrl\": \"images/aruba-mobile-native.jpg\",\n\t\"offerName\": \"Aruba, Mobile Native App\",\n\t\"offerContent\": \"We travel not to escape life, but for life not to escape us. This release is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\"\n}\n-->\n<section>\n<a href=\"#\" class=\"image featured\"><img src=\"images/aruba-mobile-native.jpg\" alt=\"\" /></a>\n<header>\n\t<h3>Aruba, Mobile Native App</h3>\n</header>\n<p>We travel not to escape life, but for life not to escape us. This <a href=\"https://www.adobe.com/solutions/testing-targeting.html#\">release</a> is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\t\t\t\t\t\t\t\n</section>",
+    "sessionId": "315335429-836"
+}
+```
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img2.png)
 
+* Step 4: Now, lets make a server call to simulate a purchase. This will be achieved by sending custom profile attributes "purchaseOnMobile" via mbox call in a server side call. As result user will qualify for audience A (Users that purchased from mobile) - Cancun offer.
+
+The request payload looks like this:
+```json
+{
+  "mbox" : "premiumReleaseLeft",  
+  "thirdPartyId" : "1312707862111",  
+  "requestLocation" : {
+    "pageURL" : "http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html",  
+    "impressionId" : "1",
+    "host" : "adobe-marketing-cloud.github.io"
+  },
+  "mboxParameters" : {
+    "nativeMobileApp" : "labuser17"
+  },
+  "profileParameters" : {
+    "purchaseOnMobile" : "true"    
+  }
+}
+```
+
+In PostMan Locate the call titled **05. Server side mbox call that add profile attributes** and click "Send"
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img4.png)
+
+The response will be for the Cancun offer since the profile contains the purchaseOnMobile parameter.
+
+```json
+{
+    "thirdPartyId": "1312707862111",
+    "content": "<!-- \n{\n\t\"imageUrl\": \"images/cancun.jpg\",\n\t\"offerName\": \"Cancun like never before (Purchase on mobile)\",\n\t\"offerContent\": \"We travel not to escape life, but for life not to escape us. This release is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\"\n}\n-->\n<section>\n<a href=\"#\" class=\"image featured\"><img src=\"images/cancun.jpg\" alt=\"\" /></a>\n<header>\n\t<h3>Cancun like never before (Purchase on mobile)</h3>\n</header>\n<p>We travel not to escape life, but for life not to escape us. This <a href=\"https://www.adobe.com/solutions/testing-targeting.html#\">release</a> is all about features and productivity. Target makes it easy for you to create personalized digital experiences that deliver real results and revenue.\t\t\t\t\t\t\t\n</section>",
+    "sessionId": "31533439-836"
+}
+```
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img5.png)
+
 _**Note**: Now your visitor profile referred to by your thirdparty id has recorded a purchase from the Mobile app – so you should see the corresponding experience when we refresh your browser using the same third party id._
+
+* Step 5: Refresh your browser now to see the new experience that is shown for visitors after mobile app purchase.
+
+##Exercise 2: Profile APIs
 
 * Step 4: Inspect your profile to see if the mobile app update has registered, for this you will use the Profile Fetch Api call.
 Locate the call titled “06. View profile by thirdPartyId” in Postman and run it
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img3.png)
-
-* Step 5: Refresh your browser now to see the new experience that is shown for visitors after mobile app purchase.
