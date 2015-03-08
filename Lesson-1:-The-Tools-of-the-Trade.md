@@ -14,7 +14,7 @@ _Please note that each lab participant will have a unique USERNUMBER, which you 
 
 * Step 2: Browse to url for Adobe Marketing Cloud : https://adobesummit2015.marketing.adobe.com/
 
-* Step 3a) choose “sign in with adobe id” blue button from login page
+* Step 3a) choose “Sign in with Adobe ID” blue button from login page
 
 * Step 3b) Login using:
 User Name: labusersummit@gmail.com
