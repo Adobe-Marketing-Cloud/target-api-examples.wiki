@@ -1,12 +1,41 @@
 ##Objective
 In this lesson we will learn how to use profile api to inspect and update profiles without using mbox calls. We will then use the attributes that were updated offline in custom success metrics.
 
+For this lesson, we will be working with your thirdpartyId, please visit your Travel website 
+
+`http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser<USERNUMBER>.html` 
+for example [http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/labuser71.html)
+
+Now Scroll down to see your third party id.
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson6_img0.png)
+
 ##Exercise 1: Profile fetch api
 
-* Step 1: Inspect your profile to see if the mobile app update has registered, for this you will use the Profile Fetch Api call.
-In Postman Locate the call titled “06. View profile by thirdPartyId”, update the url to match your thirdPartyId and click Send.
+Lets see what is stored in your profile using the profile fetch api.
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson5_img3.png)
+* Step 1: In Postman, Locate the call titled “06. View profile by thirdPartyId”, update the request url to match your thirdPartyId and click Send.
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson6_img1.png)
+
+You should get back a response that looks like the following:
+
+```json
+{
+    "client": "adobesummit2015",
+    "visitorId": "829946593",
+    "modifiedAt": "2015-03-08T00:14:22.571-05:00",
+    "profileAttributes": {
+        "purchaseOnMobile": {
+            "value": "true",
+            "modifiedAt": "2015-03-08T00:14:22.571-05:00"
+        }
+    }
+}
+```
+
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson6_img2.png)
+
 
 ##Exercise 2: Profile update api
 
@@ -16,11 +45,17 @@ The aim of this step is to show how to update user context profile using profile
 
 * Step 2: Update the request with your specific thirdPartyId
 
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson6_img3.png)
+
 * Step 3: click send
+![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson6_img4.png)
 
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson6_img1.png)
-
-```json
+```xml
+<response>
+    <success>true</success>
+    <visitorId></visitorId>
+    <message>Request successfully submitted</message>
+</response>
 ```
 
 ##Exercise 3: Bulk profile update API
@@ -28,6 +63,8 @@ The aim of this step is to show how to update user context profile using profile
 You can use the bulk profile update api to update several profiles at the same time.
 
 Step 1: Using TextEdit, create the a file called "bulkprofile.txt" on your Desktop directory, with the following contents.
+
+Note that you need to replace the thirdPartyId with your value.
 
 ```code
 batch=thirdPartyId, shippingCountry, visitorType
@@ -66,29 +103,9 @@ curl -k http://adobesummit2015.tt.omtrdc.net/rest/v1/profiles/thirdPartyId/21584
 {"client":"adobesummit2015","visitorId":"2158462093","modifiedAt":"2015-03-07T09:54:26.000-05:00","profileAttributes":{"visitorType":{"value":"Awesome","modifiedAt":"2015-03-07T09:54:26.000-05:00"},"shippingCountry":{"value":"Chicago","modifiedAt":"2015-03-07T09:54:26.000-05:00"}}}
 ```
 
-##Exercise 4: Setting up Audience in reporting in Target Standard 
-
-* Step 1: Open up the Activity in Target Standard, edit the activity and go to the “Settings” step
-
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson6_img2.png)
-
-* Step 2: Click on “+” button under Audiences for reporting
-
-* Step 3: Choose the POS Presence reporting segment, and click Add to Reports.
-
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson6_img3.png)
-
-If you choose to inspect the POS Presence audience, you will see that it checks whether a POSpresence parameter is in the profile.
-
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson6_img4.png)
-
-You may also choose to add this audience targeting condition on the conversion step like this:
-
-![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson6_img5.png)
-
 ##Conclusion
 
-In this lesson you learnt how to update the profile using the profile update api and use that condition in an audience for targeting in a success metric or reporting audience.
+In this lesson you learnt how to fetch and update profiles using the Adobe Target Profile apis.
 
 
 
