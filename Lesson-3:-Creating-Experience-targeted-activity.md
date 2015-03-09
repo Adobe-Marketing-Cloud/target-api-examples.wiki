@@ -2,7 +2,7 @@
 
 In this lesson, you will be setting up an experience targeted activity in Adobe Target Standard. 
 
-Our goal is to setup an activity which will be used across several devices. To do this we will use pre defined audience definitions targeting specific devices and create experiences for them.
+Our goal is to setup an activity which will be used across several devices. To do this we will use predefined audience definitions targeting specific devices and create experiences for them.
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson3_img0.png)
 
