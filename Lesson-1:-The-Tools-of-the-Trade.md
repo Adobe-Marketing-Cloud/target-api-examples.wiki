@@ -55,6 +55,9 @@ Enter the username to be `labuser<USERNUMBER>@adobesummit.com` like labuser1@ado
 In Exercise 3, you will get familiar with PostMan and Target APIs.
 
 PostMan is a useful Chrome browser plugin that can be used to exercise REST api calls. We will be using this tool throughout this lab to test out various Target APIs.
+
+(Note: If PostMan collection is missing please import it from https://www.getpostman.com/collections/3955034412e31454bae6)
+
 * Step 1: Click on the PostMan Icon on the Chrome browser toolbar, or access from Plugins
 
 ![](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/lab-images/lesson1_img5.png)
