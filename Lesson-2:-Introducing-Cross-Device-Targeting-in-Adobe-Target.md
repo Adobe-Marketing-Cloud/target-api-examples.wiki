@@ -31,6 +31,8 @@ https://adobesummit2015.marketing.adobe.com/content/mac/adobesummit2015/target/s
 
 You may also use the link to download the mbox.js as well [http://admin10.testandtarget.omniture.com/admin/rest/v1/mboxjs/download?email=labusersummit@gmail.com&password=TargetRocks123&client=adobesummit2015](http://admin10.testandtarget.omniture.com/admin/rest/v1/mboxjs/download?email=labusersummit@gmail.com&password=TargetRocks123&client=adobesummit2015) 
 
+Another option to download the mbox.js is to execute "03. Download mbox JS to be placed on site" step from Postman library.
+
 * Step 2: Normally, you would update the mbox.js file on your site with this new file. In this lab, the website has already been updated with the latest mbox.js file.
 
 * Step 3: Browse to the url [http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/js/mbox.js](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/js/mbox.js) to inspect the mbox.js content and review the method below :
@@ -57,4 +59,3 @@ You should see the client id being passed to Adobe Target.
 In this lesson you learnt how Target manages Visitor Profiles and sessions. We learnt how to look up the visitor profile using the Profile APIs. We also learnt the concept of a third party id, and how we can pass in this id from your site using mbox.js. 
 
 Next you will be learning how to actually use Adobe Target to deliver content to this website using the client id and other parameters 
-
