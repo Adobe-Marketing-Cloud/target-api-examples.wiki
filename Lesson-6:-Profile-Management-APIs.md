@@ -78,12 +78,12 @@ batch=thirdPartyId, shippingCountry, visitorType
 2158462093, Chicago, Awesome
 ```
 
-* Step 2: Open Terminal from your Dock.
+* Step 2: Open Terminal from your Dock. ** Please change directory to the Desktop directory where the bulkprofile.txt is saved **
 
 * Step 3: Issue the following curl command:
 
 ```bash
-curl -X POST --data-binary @~/Desktop/bulkprofile.csv https://adobesummit2015.tt.omtrdc.net/m2/adobesummit2015/profile/batchUpdate -k
+curl -X POST --data-binary @bulkprofile.csv https://adobesummit2015.tt.omtrdc.net/m2/adobesummit2015/profile/batchUpdate -k
 ```
 
 This should return the response. Note that "batchId" that is part of the response. This ID identifies this specific set of profiles that were sent for the update using the bulk update api. The batchId can be used to query the status of a batch update for upto 24 hours after a bulk profile update has been submitted.
