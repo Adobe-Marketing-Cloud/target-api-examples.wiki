@@ -78,7 +78,8 @@ batch=thirdPartyId, shippingCountry, visitorType
 2158462093, Chicago, Awesome
 ```
 
-* Step 2: Open Terminal from your Dock. ** Please change directory to the Desktop directory where the bulkprofile.txt is saved **
+* Step 2: Open Terminal from your Dock. _Please change directory to the Desktop directory where the bulkprofile.txt is saved._
+
 
 * Step 3: Issue the following curl command:
 
