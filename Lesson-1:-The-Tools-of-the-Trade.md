@@ -14,7 +14,7 @@ In this exercise, you will familiarize yourself with Adobe Target's UI. You will
 
 * Step 1: Open Chrome Browser and browse to:  [http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/](http://adobe-marketing-cloud.github.io/target-api-examples/travel-demo/)
 
-* Step 2: Browse to url for Adobe Marketing Cloud : https://adobesummit2015.marketing.adobe.com/
+* Step 2: Browse to url for Adobe Marketing Cloud : https://adobe-summit-lab.marketing.adobe.com
 
 * Step 3a: Choose “Sign in with Adobe ID” blue button from the login page. If prompted for which account to use, select "Adobe ID/Personal account" and not "Enterprise ID/Company or school account".
 
