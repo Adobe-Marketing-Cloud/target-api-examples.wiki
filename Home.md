@@ -1,6 +1,6 @@
 # Targeting and Testing in the IoT era with Adobe Target
 
-##Introduction
+## Introduction
 
 Adobe Target allows you several ways to create activities, manage their targeting and deliver content seamlessly. This Lab session walks you through a series of scenarios that each marketer comes across as they try to deliver the same experience across several channels.
 
